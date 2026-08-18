@@ -1,0 +1,3682 @@
+{
+  "meta": {
+    "projectName": "涡轮叶片词元库 · 10篇论文 Demo",
+    "schemaVersion": "0.1.0",
+    "activeReviewer": "李工",
+    "updatedAt": "2026-08-18T03:19:58.235Z",
+    "paperImport": {
+      "importedAt": "2026-08-18T03:19:58.235Z",
+      "created": 0,
+      "updated": 10,
+      "skipped": 0,
+      "conversion": {
+        "termsCreated": 0,
+        "termLinks": 0,
+        "casesCreated": 0,
+        "casesUpdated": 5,
+        "casesSkipped": 2,
+        "evidenceCreated": 0,
+        "evidenceSkipped": 43
+      }
+    }
+  },
+  "documents": [
+    {
+      "id": "DOC-PAPER-E20B506D8C",
+      "title": "InTech-Inverse heat conduction problems",
+      "citation": "2018 · PDF 论文",
+      "year": 2018,
+      "fileName": "InTech-Inverse_heat_conduction_problems.pdf",
+      "sourcePath": "InTech-Inverse_heat_conduction_problems.pdf",
+      "sourceType": "pdf",
+      "sourceHash": "63a6a4c56573557c257d5d99b940bc1004965316fbc0950725be9e3c3140a583",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 36,
+      "bytes": 631450,
+      "extractedCharacters": 8463,
+      "abstractPreview": "",
+      "textPreview": "1\n\n Inverse Heat Conduction Problems\n Krzysztof Grysa\n Kielce University of Technology\n Poland\n\n1. Introduction\nIn the heat conduction problems if the heat flux and/or temperature histories at the surface\nof a solid body are known as functions of time, then the temperature distribution can be\nfound. This is termed as a direct problem. However in many heat transfer situations, the\nsurface heat flux and temperature histories must be determined from transient temperature\nmeasurements at one or more interior locations. This is an inverse problem. Briefly speaking\none might say the inverse problems are concerned with determining causes for a desired or\nan observed effect.\nThe concept of an inverse problem have gained widespread acceptance in modern applied\nmathematics, although it is unlikely that any rigorous formal definition of this concept exists.\nMost commonly, by inverse problem is meant a problem of determining various quantitative\ncharacteristics of a medium such as density, thermal conductivity, surface loading, shape of a\nsolid body etc. , by observation over physical fields in the medium or – in other words - a\ngeneral framework that is used to convert observed measurements i",
+      "termCandidates": [
+        {
+          "canonicalNameZh": "表面热流",
+          "canonicalNameEn": "surface heat flux",
+          "phrases": [
+            "surface heat flux",
+            "heat flux",
+            "表面热流",
+            "热流密度"
+          ],
+          "category": "physical_quantity",
+          "definition": "单位面积表面上的传热速率，方向和正负号约定需由来源限定。",
+          "definitionScope": "传热、热边界与逆热传导问题",
+          "unit": "W/m²",
+          "quantityKind": "heat_flux",
+          "occurrences": 4,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "In the heat conduction problems if the heat flux and/or temperature histories at the surface",
+          "contextBefore": "1 Inverse Heat Conduction Problems Krzysztof Grysa Kielce University of Technology Poland 1. Introduction",
+          "contextAfter": "of a solid body are known as functions of time, then the temperature distribution can be found. This is termed as a direct problem. However in many heat transfer situations, the su",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "逆热传导",
+          "canonicalNameEn": "inverse heat conduction",
+          "phrases": [
+            "inverse heat conduction",
+            "逆热传导"
+          ],
+          "category": "method_model",
+          "definition": "依据内部或边界温度等观测反演未知热边界条件或热物性参数的方法。",
+          "definitionScope": "逆热传导问题及其数值反演方法",
+          "occurrences": 2,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "Inverse Heat Conduction Problems",
+          "contextBefore": "1",
+          "contextAfter": "Krzysztof Grysa Kielce University of Technology Poland 1. Introduction In the heat conduction problems if the heat flux and/or temperature histories at the surface of a solid b",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "传热系数",
+          "canonicalNameEn": "heat transfer coefficient",
+          "phrases": [
+            "heat transfer coefficient",
+            "heat-transfer coefficient",
+            "传热系数"
+          ],
+          "category": "physical_quantity",
+          "definition": "表征流体与壁面之间对流换热强度的比例系数。",
+          "definitionScope": "对流换热与气膜冷却语境",
+          "unit": "W/(m²·K)",
+          "quantityKind": "heat_transfer_coefficient",
+          "occurrences": 1,
+          "page": 3,
+          "locator": "第 3 页 · 正文词项",
+          "quote": "the outward normal; hc denotes the heat transfer coefficient, [W/m2 K]; Tb , qb and T0 are",
+          "contextBefore": "[K]; k denotes thermal conductivity, [W/m K]; Q v is the rate of heat generation per unit volume, [W/m3], frequently termed as source function;  / n means differentiation along",
+          "contextAfter": " of the domain  is divided into three disjoint parts denoted with subscripts D for given functions and Te stands for environmental temperature, tf – final time. The boundary",
+          "confidence": 0.82
+        }
+      ],
+      "termCount": 3,
+      "anchorCount": 4,
+      "caseCount": 1,
+      "license": "项目内部研究与验证",
+      "sourceVersion": "sha256:63a6a4c56573557c",
+      "pipelineVersion": "paper-rule-v2",
+      "importedAt": "2026-08-18T03:19:58.235Z",
+      "conversionStatus": "generated"
+    },
+    {
+      "id": "DOC-PAPER-406106091B",
+      "title": "Estimation of Surface Heat Flux and Surface Temperature during Inverse Heat Conduction under Varying Spray Parameters and Sample Initial Temperature",
+      "citation": "2015 · PDF 论文",
+      "year": 2015,
+      "fileName": "Estimation of Surface Heat Flux and Surface Temperature during Inverse Heat Conduction under Varying Spray Parameters and Sample Initial Temperature.pdf",
+      "sourcePath": "Estimation of Surface Heat Flux and Surface Temperature during Inverse Heat Conduction under Varying Spray Parameters and Sample Initial Temperature.pdf",
+      "sourceType": "pdf",
+      "sourceHash": "458603060cbc9a0160edc528e6825f02324907c66600e1131ad4045d8c7df0a4",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 14,
+      "bytes": 2936711,
+      "extractedCharacters": 14144,
+      "abstractPreview": "",
+      "textPreview": "Hindawi Publishing Corporation\ne Scientific World Journal\nVolume 2014, Article ID 721620, 13 pages\nhttp://dx.doi.org/10.1155/2014/721620\n\nResearch Article\nEstimation of Surface Heat Flux and Surface Temperature\nduring Inverse Heat Conduction under Varying Spray\nParameters and Sample Initial Temperature\n\n Muhammad Aamir,1 Qiang Liao,1 Xun Zhu,1 Aqeel-ur-Rehman,2 Hong Wang,1 and\n Muhammad Zubair3\n 1\n Key Laboratory of Low-grade Energy Utilization Technologies and Systems, Chongqing University, Chongqing 400030, China\n 2\n College of Computer Science and Engineering, Chongqing University, Chongqing 400030, China\n 3\n Department of Basic Sciences, University of Engineering and Technology (UET), Taxila 47080, Pakistan\n\n Correspondence should be addressed to Muhammad Aamir; aamir.muhammad1@cqu.edu.cn\n\n Received 7 January 2014; Accepted 16 February 2014; Published 1 April 2014\n\n Academic Editors: S. Kalligeros and A. J. N. Khalifa\n\n Copyright © 2014 Muhammad Aamir et al. This is an open access article distributed under the Creative Commons Attribution\n License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly\n cited.\n\n An ",
+      "termCandidates": [
+        {
+          "canonicalNameZh": "表面热流",
+          "canonicalNameEn": "surface heat flux",
+          "phrases": [
+            "surface heat flux",
+            "heat flux",
+            "表面热流",
+            "热流密度"
+          ],
+          "category": "physical_quantity",
+          "definition": "单位面积表面上的传热速率，方向和正负号约定需由来源限定。",
+          "definitionScope": "传热、热边界与逆热传导问题",
+          "unit": "W/m²",
+          "quantityKind": "heat_flux",
+          "occurrences": 23,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "Estimation of Surface Heat Flux and Surface Temperature",
+          "contextBefore": "Hindawi Publishing Corporation e Scientific World Journal Volume 2014, Article ID 721620, 13 pages http://dx.doi.org/10.1155/2014/721620 Research Article",
+          "contextAfter": "during Inverse Heat Conduction under Varying Spray Parameters and Sample Initial Temperature Muhammad Aamir,1 Qiang Liao,1 Xun Zhu,1 Aqeel-ur-Rehman,2 Hong Wang,1 and Muhammad Z",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "表面温度",
+          "canonicalNameEn": "surface temperature",
+          "phrases": [
+            "surface temperature",
+            "wall temperature",
+            "表面温度",
+            "壁面温度"
+          ],
+          "category": "physical_quantity",
+          "definition": "固体或流体边界表面处的温度状态量。",
+          "definitionScope": "热边界、热测量与传热反演问题",
+          "unit": "K",
+          "quantityKind": "thermodynamic_temperature",
+          "occurrences": 7,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "Estimation of Surface Heat Flux and Surface Temperature",
+          "contextBefore": "Hindawi Publishing Corporation e Scientific World Journal Volume 2014, Article ID 721620, 13 pages http://dx.doi.org/10.1155/2014/721620 Research Article",
+          "contextAfter": "during Inverse Heat Conduction under Varying Spray Parameters and Sample Initial Temperature Muhammad Aamir,1 Qiang Liao,1 Xun Zhu,1 Aqeel-ur-Rehman,2 Hong Wang,1 and Muhammad Z",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "逆热传导",
+          "canonicalNameEn": "inverse heat conduction",
+          "phrases": [
+            "inverse heat conduction",
+            "逆热传导"
+          ],
+          "category": "method_model",
+          "definition": "依据内部或边界温度等观测反演未知热边界条件或热物性参数的方法。",
+          "definitionScope": "逆热传导问题及其数值反演方法",
+          "occurrences": 5,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "during Inverse Heat Conduction under Varying Spray",
+          "contextBefore": "e Scientific World Journal Volume 2014, Article ID 721620, 13 pages http://dx.doi.org/10.1155/2014/721620 Research Article Estimation of Surface Heat Flux and Surface Temperature",
+          "contextAfter": "Parameters and Sample Initial Temperature Muhammad Aamir,1 Qiang Liao,1 Xun Zhu,1 Aqeel-ur-Rehman,2 Hong Wang,1 and Muhammad Zubair3 1 Key Laboratory of Low-grade Energy Utili",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "传热系数",
+          "canonicalNameEn": "heat transfer coefficient",
+          "phrases": [
+            "heat transfer coefficient",
+            "heat-transfer coefficient",
+            "传热系数"
+          ],
+          "category": "physical_quantity",
+          "definition": "表征流体与壁面之间对流换热强度的比例系数。",
+          "definitionScope": "对流换热与气膜冷却语境",
+          "unit": "W/(m²·K)",
+          "quantityKind": "heat_transfer_coefficient",
+          "occurrences": 1,
+          "page": 2,
+          "locator": "第 2 页 · 正文词项",
+          "quote": "is supposed to be achieved if the multiplication product of boundary heat transfer coefficient ℎ at 𝑥 = 𝐿 are unknown",
+          "contextBefore": "s study deals with a boundary inverse problem. In a boundary is called ultrafast cooling [17, 18]. Ultrafast cooling (UFC) inverse problem, boundary heat flux at 𝑥 = 0 and/or the",
+          "contextAfter": "plate thickness (mm) and cooling rate (∘ C/s) is greater than a and objective is to determine heat flux boundary condition threshold value of 800 [19, 20]. as function of time, whi",
+          "confidence": 0.82
+        }
+      ],
+      "termCount": 4,
+      "anchorCount": 5,
+      "caseCount": 1,
+      "license": "项目内部研究与验证",
+      "sourceVersion": "sha256:458603060cbc9a01",
+      "pipelineVersion": "paper-rule-v2",
+      "importedAt": "2026-08-18T03:19:58.235Z",
+      "conversionStatus": "generated"
+    },
+    {
+      "id": "DOC-PAPER-1B00DFB58F",
+      "title": "Establishment of a long-short-term-memory model to predict film cooling effectiveness under superposition conditions",
+      "citation": "Li Yang",
+      "year": 2020,
+      "fileName": "Establishment of a long-short-term-memory model to predict film.pdf",
+      "sourcePath": "Establishment of a long-short-term-memory model to predict film.pdf",
+      "sourceType": "pdf",
+      "sourceHash": "5f19fd139ffd58a64720141ba335d1359c2aaabf7aa628b8d18e991f2fe62f70",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 12,
+      "bytes": 2742031,
+      "extractedCharacters": 19070,
+      "abstractPreview": "",
+      "textPreview": "International Journal of Heat and Mass Transfer 160 (2020) 120231\n\n Contents lists available at ScienceDirect\n\n International Journal of Heat and Mass Transfer\n journal homepage: www.elsevier.com/locate/hmt\n\nEstablishment of a long-short-term-memory model to predict film\ncooling effectiveness under superposition conditions\nLi Yang a,b, Qi Wang a,b, Kang Huang a,c,∗, Yu Rao b\na\n State Key Laboratory of Aerodynamics, Mianyang, Sichuan, 621000, China\nb\n School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China\nc\n China Aerodynamics Research and Development Center, Mianyang, Sichuan, 621000\n\na r t i c l e i n f o a b s t r a c t\n\nArticle history: Film cooling is an important and widely used technology to protect hot sections of gas turbines. The last\nReceived 20 March 2020 decades witnessed a fast growth of research and publications in the field of film cooling. However, except\nRevised 6 July 2020\n for the correlations for single row film cooling and the Seller’ model for cooling superposition, there were\nAccepted 20 July 2020\n rarely generalized models for film cooling under superposition conditions. Meanwhile, numerous data obAvailable online 31 July 20",
+      "termCandidates": [
+        {
+          "canonicalNameZh": "气膜冷却",
+          "canonicalNameEn": "film cooling",
+          "phrases": [
+            "film cooling",
+            "film-cooling",
+            "气膜冷却"
+          ],
+          "category": "physical_phenomenon",
+          "definition": "通过冷却孔在受热表面形成低温保护膜，以降低高温主流对部件的热负荷。",
+          "definitionScope": "燃气轮机及其他高温部件表面冷却语境",
+          "occurrences": 51,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "Article history: Film cooling is an important and widely used technology to protect hot sections of gas turbines.",
+          "contextBefore": "ng, Shanghai Jiao Tong University, Shanghai, 200240, China c China Aerodynamics Research and Development Center, Mianyang, Sichuan, 621000 a r t i c l e i n f o a b s t r a c t",
+          "contextAfter": "The last Received 20 March 2020 decades witnessed a fast growth of research and publications in the field of film cooling. However, except Revised 6 July 2020 for the correlation",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "机器学习",
+          "canonicalNameEn": "machine learning",
+          "phrases": [
+            "machine learning",
+            "机器学习"
+          ],
+          "category": "method_model",
+          "definition": "从数据中学习映射关系或结构规律，并用于预测、分类、生成或决策的方法体系。",
+          "definitionScope": "工程数据建模与设计辅助",
+          "occurrences": 7,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "also be transferred from simulation datasets to experimental datasets using advanced machine learning",
+          "contextBefore": "rows of holes. The presented method could serve as a base model that allowed past and future film cooling research to contribute to a common data base. Meanwhile, the model could",
+          "contextAfter": "algorithms in the future. © 2020 Elsevier Ltd. All rights reserved. 1. Introduction non-linear and complicated, which made it extremely diﬃcult to model film cooling. As a cons",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "气膜冷却效率",
+          "canonicalNameEn": "film cooling effectiveness",
+          "phrases": [
+            "film cooling effectiveness",
+            "adiabatic effectiveness",
+            "气膜冷却效率",
+            "气膜效率"
+          ],
+          "category": "performance_metric",
+          "definition": "用于量化气膜对受热表面温度保护效果的无量纲指标，具体定义与温度基准需由来源限定。",
+          "definitionScope": "气膜冷却实验、数值模拟与预测模型",
+          "unit": "1",
+          "quantityKind": "dimensionless_ratio",
+          "occurrences": 2,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": ") and film cooling effectiveness, recent studies attempted to use highmainstream condition parameters (turbulence intensity, stream- fidelity simulations and measurement methods to characterize film",
+          "contextBefore": "treamwise hole pitch, scattered hole distributions etc.), Due to the diﬃculty to establish a robust model to predict coolant condition parameters (blowing ratio, density ratio etc.",
+          "contextAfter": "wise pressure gradient, flow bending, surface curvature etc.). All cooling, focusing on full coverage and transient effects. Andreini the parameters mentioned above have non-neglig",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "长短期记忆网络",
+          "canonicalNameEn": "long short-term memory",
+          "phrases": [
+            "long-short-term-memory",
+            "long short-term memory",
+            "lstm",
+            "长短期记忆"
+          ],
+          "category": "method_model",
+          "definition": "通过门控状态机制建模序列长期依赖关系的循环神经网络。",
+          "definitionScope": "序列预测与时空工程数据建模",
+          "occurrences": 2,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "Establishment of a long-short-term-memory model to predict film",
+          "contextBefore": "t and Mass Transfer 160 (2020) 120231 Contents lists available at ScienceDirect International Journal of Heat and Mass Transfer journal homepage: www.elsevier.com/locate/hmt",
+          "contextAfter": "cooling effectiveness under superposition conditions Li Yang a,b, Qi Wang a,b, Kang Huang a,c,∗, Yu Rao b a State Key Laboratory of Aerodynamics, Mianyang, Sichuan, 621000, China",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "深度学习",
+          "canonicalNameEn": "deep learning",
+          "phrases": [
+            "deep learning",
+            "deep neural network",
+            "深度学习"
+          ],
+          "category": "method_model",
+          "definition": "利用多层神经网络学习数据表征与复杂映射关系的机器学习方法。",
+          "definitionScope": "工程代理模型、场预测与参数反演",
+          "occurrences": 1,
+          "page": 3,
+          "locator": "第 3 页 · 正文词项",
+          "quote": "versarial Networks (GAN) [15] based on multiple convolution lay- The present study utilized an advanced deep learning algoers, to further improve the accuracy of the models.",
+          "contextBefore": "ained in the network. Ad- parameters could be succeeded and transferred to a higher-fidelity ditionally, the authors proposed a more advanced Generative Ad- dataset in the future.",
+          "contextAfter": "These novel rithm to model the superposition of film cooling under compliconcepts made CNN very eﬃcient in reducing the required sample cated conditions, including multiple blowin",
+          "confidence": 0.82
+        }
+      ],
+      "termCount": 5,
+      "anchorCount": 6,
+      "caseCount": 1,
+      "license": "项目内部研究与验证",
+      "sourceVersion": "sha256:5f19fd139ffd58a6",
+      "pipelineVersion": "paper-rule-v2",
+      "importedAt": "2026-08-18T03:19:58.235Z",
+      "conversionStatus": "generated"
+    },
+    {
+      "id": "DOC-PAPER-FF7D8FDAC7",
+      "title": "Establishment of a generalizable model on a small-scale dataset to predict the surface pressure distribution of gas turbine blades",
+      "citation": "Qi Wang",
+      "year": 2020,
+      "fileName": "Establishment of a generalizable model on a sm.pdf",
+      "sourcePath": "Establishment of a generalizable model on a sm.pdf",
+      "sourceType": "pdf",
+      "sourceHash": "02ea64c25f590f670eb10b79f17a7eca9d36a9f2adeac1a39b8558058d26f6fb",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 17,
+      "bytes": 8548843,
+      "extractedCharacters": 18694,
+      "abstractPreview": "",
+      "textPreview": "Energy 214 (2021) 118878\n\n Contents lists available at ScienceDirect\n\n Energy\n journal homepage: www.elsevier.com/locate/energy\n\nEstablishment of a generalizable model on a small-scale dataset to\npredict the surface pressure distribution of gas turbine blades\nQi Wang, Li Yang*, Yu Rao\nSchool of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China\n\na r t i c l e i n f o a b s t r a c t\n\nArticle history: The main challenge of establishing a model to predict the flow fields of turbomachinery was insufficient\nReceived 16 April 2020 data. This study aimed to establish a generalizable and accurate model on a small-scale dataset to costReceived in revised form effectively predict the surface pressure distribution of a turbine rotor cascade with widely varying ge-\n28 July 2020\n ometries and boundary conditions. To meet this purpose, a novel concept of transfer learning was\nAccepted 16 September 2020\n introduced, which was defined as transferring knowledge from a large-scale but low-fidelity dataset to a\nAvailable online 6 October 2020\n small-scale but high-fidelity dataset. A Conditional Generative Adversarial Neural Network was designed\n as the pre-trained networ",
+      "termCandidates": [
+        {
+          "canonicalNameZh": "深度学习",
+          "canonicalNameEn": "deep learning",
+          "phrases": [
+            "deep learning",
+            "deep neural network",
+            "深度学习"
+          ],
+          "category": "method_model",
+          "definition": "利用多层神经网络学习数据表征与复杂映射关系的机器学习方法。",
+          "definitionScope": "工程代理模型、场预测与参数反演",
+          "occurrences": 9,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "mance of multiple designs based on detailed flow fields and making deep learning, can overcome the disadvantage mentioned above to",
+          "contextBefore": "ations in aerodynamic design and optimization, optimization. where there are requirements of quickly evaluating the perfor- Advanced modeling methods, such as machine learning and",
+          "contextAfter": "adjustments accordingly. Therefore, there is a need for developing a a certain extent because of its strong data characterization ability cost-effective and accurate method, which",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "涡轮叶片",
+          "canonicalNameEn": "turbine blade",
+          "phrases": [
+            "turbine blade",
+            "gas turbine blade",
+            "涡轮叶片"
+          ],
+          "category": "component",
+          "definition": "涡轮级中从高温高压工质获取功或引导流动的叶片部件。",
+          "definitionScope": "燃气轮机与航空发动机涡轮部件",
+          "occurrences": 6,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "predict the surface pressure distribution of gas turbine blades",
+          "contextBefore": ") 118878 Contents lists available at ScienceDirect Energy journal homepage: www.elsevier.com/locate/energy Establishment of a generalizable model on a small-scale dataset to",
+          "contextAfter": "Qi Wang, Li Yang*, Yu Rao School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China a r t i c l e i n f o a b s t r a c t Article history: The main",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "机器学习",
+          "canonicalNameEn": "machine learning",
+          "phrases": [
+            "machine learning",
+            "机器学习"
+          ],
+          "category": "method_model",
+          "definition": "从数据中学习映射关系或结构规律，并用于预测、分类、生成或决策的方法体系。",
+          "definitionScope": "工程数据建模与设计辅助",
+          "occurrences": 3,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "where there are requirements of quickly evaluating the perfor- Advanced modeling methods, such as machine learning and",
+          "contextBefore": "-consuming and computationally expensive to are required for high-precision turbomachinery design and perform CFD simulations in aerodynamic design and optimization, optimization.",
+          "contextAfter": "mance of multiple designs based on detailed flow fields and making deep learning, can overcome the disadvantage mentioned above to adjustments accordingly. Therefore, there is a ne",
+          "confidence": 0.82
+        }
+      ],
+      "termCount": 3,
+      "anchorCount": 4,
+      "caseCount": 1,
+      "license": "项目内部研究与验证",
+      "sourceVersion": "sha256:02ea64c25f590f67",
+      "pipelineVersion": "paper-rule-v2",
+      "importedAt": "2026-08-18T03:19:58.235Z",
+      "conversionStatus": "generated"
+    },
+    {
+      "id": "DOC-PAPER-62BCD27093",
+      "title": "attention pinn",
+      "citation": "2020 · PDF 论文",
+      "year": 2020,
+      "fileName": "attention pinn.pdf",
+      "sourcePath": "attention pinn.pdf",
+      "sourceType": "pdf",
+      "sourceHash": "a51b247ddf9b75bf6f0ff22a115c5c4c2291b421502e86a2d020a61151bc08fc",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 12,
+      "bytes": 1319666,
+      "extractedCharacters": 10730,
+      "abstractPreview": "Physics-Informed Neural Networks (PINNs) have emerged recently as a promising application of deep neural networks to the numerical solution of nonlinear partial differential equations (PDEs). However, the original PINN algorithm is known to suffer from stability and accuracy problems in cases where the solution has sharp spatio-temporal transitions. These “stiff” PDEs require an unreasonably large number of collocation points to be solved accurately. It has been recognized that adaptive procedures are needed to force the neural network to fit accurately the stubborn spots in the solution of stiff PDEs. To accomplish this, previous approaches have used fixed weights hard-coded over regions of the solution deemed to be important. In this paper, we propose a fundamentally new method to train PINNs adaptively, where the adaptation weights are fully trainable, so the neural network learns by itself which regions of the solution are difficult and is forced to focus on them, which is reminiscent of soft multiplicative-mask attention mechanism used in computer vision. The basic idea behind these Self-Adaptive PINNs is to make the weights increase where the corresponding loss is higher, which is accomplished by training the network to simultaneously minimize the losses and maximize the weights, i.e., to find a saddle point in the cost surface. We show that this is formally equivalent to solving a PDE-constrained optimization problem using a penaltybased method, though in a way where the monotonically-nondecreasing penalty coefficients are trainable. Numerical experiments with an Allen-Cahn “stiff” PDE, the Self-Adaptive PINN outperformed other state-of-the-art PINN algorithms in L2 error by a wide margin, while using a smaller number of training epochs. An Appendix contains addi",
+      "textPreview": "Self-Adaptive Physics-Informed Neural Networks\n using a Soft Attention Mechanism\n\n Levi D. McClenny∗ Ulisses Braga-Neto\n Department of Electrical and Computer Engineering\n Texas A&M University\n\narXiv:2009.04544v2 [cs.LG] 15 Sep 2020\n College Station, TX USA\n {levimcclenny,ulisses}@tamu.edu\n\n Abstract\n Physics-Informed Neural Networks (PINNs) have emerged recently as a promising\n application of deep neural networks to the numerical solution of nonlinear partial\n differential equations (PDEs). However, the original PINN algorithm is known\n to suffer from stability and accuracy problems in cases where the solution has\n sharp spatio-temporal transitions. These “stiff” PDEs require an unreasonably large\n number of collocation points to be solved accurately. It has been recognized that\n adaptive procedures are needed to force the neural network to fit accurately the stubborn spots in the solution of stiff PDEs. To accomplish this, previous approaches\n have used fixed weights hard-coded over regions of the solution deemed to be\n important. In this paper, we propose a fundamentally new method to train PINNs\n adaptively, where the adaptation weights are fully trainable, so the neural networ",
+      "termCandidates": [
+        {
+          "canonicalNameZh": "物理信息神经网络",
+          "canonicalNameEn": "physics-informed neural network",
+          "phrases": [
+            "physics-informed neural network",
+            "physics informed neural network",
+            "pinn",
+            "物理信息神经网络"
+          ],
+          "category": "method_model",
+          "definition": "将控制方程、边界条件等物理约束纳入神经网络训练目标的建模方法。",
+          "definitionScope": "偏微分方程求解与工程场重建",
+          "occurrences": 25,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "Self-Adaptive Physics-Informed Neural Networks",
+          "contextBefore": "",
+          "contextAfter": "using a Soft Attention Mechanism Levi D. McClenny∗ Ulisses Braga-Neto Department of Electrical and Computer Engineering Texas A&M University arXiv:2009.04544v2 [cs.LG] 15 Sep",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "偏微分方程",
+          "canonicalNameEn": "partial differential equation",
+          "phrases": [
+            "partial differential equation",
+            "pde",
+            "偏微分方程"
+          ],
+          "category": "method_model",
+          "definition": "包含多变量函数及其偏导数的方程，用于描述连续介质中的空间—时间演化规律。",
+          "definitionScope": "流体、传热与其他连续介质问题",
+          "occurrences": 18,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "differential equations (PDEs).",
+          "contextBefore": "u.edu Abstract Physics-Informed Neural Networks (PINNs) have emerged recently as a promising application of deep neural networks to the numerical solution of nonlinear partial",
+          "contextAfter": "However, the original PINN algorithm is known to suffer from stability and accuracy problems in cases where the solution has sharp spatio-temporal transitions. These “stiff” PDE",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "深度学习",
+          "canonicalNameEn": "deep learning",
+          "phrases": [
+            "deep learning",
+            "deep neural network",
+            "深度学习"
+          ],
+          "category": "method_model",
+          "definition": "利用多层神经网络学习数据表征与复杂映射关系的机器学习方法。",
+          "definitionScope": "工程代理模型、场预测与参数反演",
+          "occurrences": 3,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "application of deep neural networks to the numerical solution of nonlinear partial",
+          "contextBefore": "009.04544v2 [cs.LG] 15 Sep 2020 College Station, TX USA {levimcclenny,ulisses}@tamu.edu Abstract Physics-Informed Neural Networks (PINNs) have emerged recently as a promising",
+          "contextAfter": "differential equations (PDEs). However, the original PINN algorithm is known to suffer from stability and accuracy problems in cases where the solution has sharp spatio-temporal",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "机器学习",
+          "canonicalNameEn": "machine learning",
+          "phrases": [
+            "machine learning",
+            "机器学习"
+          ],
+          "category": "method_model",
+          "definition": "从数据中学习映射关系或结构规律，并用于预测、分类、生成或决策的方法体系。",
+          "definitionScope": "工程数据建模与设计辅助",
+          "occurrences": 1,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "As part of the burgeoning field of scientific machine learning [1], physics-informed neural networks",
+          "contextBefore": "of training epochs. An Appendix contains additional results with Burger’s and Helmholtz PDEs, which confirmed the trends observed in the Allen-Cahn experiments. 1 Introduction",
+          "contextAfter": "(PINNs) have emerged recently as an alternative to traditional partial different equation (PDE) solvers [2, 3, 4, 5]. Typical black-box deep learning methodologies do not take in",
+          "confidence": 0.82
+        }
+      ],
+      "termCount": 4,
+      "anchorCount": 4,
+      "caseCount": 0,
+      "license": "项目内部研究与验证",
+      "sourceVersion": "sha256:a51b247ddf9b75bf",
+      "pipelineVersion": "paper-rule-v2",
+      "importedAt": "2026-08-18T03:19:58.234Z",
+      "conversionStatus": "generated"
+    },
+    {
+      "id": "DOC-PAPER-7A2449F821",
+      "title": "An inverse boundary element methodgenetic",
+      "citation": "2004 · PDF 论文",
+      "year": 2004,
+      "fileName": "An inverse boundary element methodgenetic.pdf",
+      "sourcePath": "An inverse boundary element methodgenetic.pdf",
+      "sourceType": "pdf",
+      "sourceHash": "892f39e92c4abd3421e0614e184ee20c6575c727c6f130b52648d76106575387",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 21,
+      "bytes": 587682,
+      "extractedCharacters": 7332,
+      "abstractPreview": "",
+      "textPreview": "Inverse Problems in Science and Engineering\n\n ISSN: 1741-5977 (Print) 1741-5985 (Online) Journal homepage: https://www.tandfonline.com/loi/gipe20\n\nAn inverse boundary element method/genetic\nalgorithm based approach for retrieval of multidimensional heat transfer coefficients within film\ncooling holes/slots\n\nM. Silieti , E. Divo & A. J. Kassab\n\nTo cite this article: M. Silieti , E. Divo & A. J. Kassab (2005) An inverse boundary element method/\ngenetic algorithm based approach for retrieval of multi-dimensional heat transfer coefficients\nwithin film cooling holes/slots, Inverse Problems in Science and Engineering, 13:1, 79-98, DOI:\n10.1080/10682760412331284363\n\nTo link to this article: https://doi.org/10.1080/10682760412331284363\n\n Published online: 22 Aug 2006.\n\n Submit your article to this journal\n\n Article views: 26\n\n Citing articles: 6 View citing articles\n\n Full Terms & Conditions of access and use can be found at\n https://www.tandfonline.com/action/journalInformation?journalCode=gipe20\n\fInverse Problems in Science and Engineering\nVol. 13, No. 1, February 2005, 79–98\n\n An inverse boundary element method/genetic algorithm\n based approach for retrieval of multi-dimensional heat\n t",
+      "termCandidates": [
+        {
+          "canonicalNameZh": "气膜冷却",
+          "canonicalNameEn": "film cooling",
+          "phrases": [
+            "film cooling",
+            "film-cooling",
+            "气膜冷却"
+          ],
+          "category": "physical_phenomenon",
+          "definition": "通过冷却孔在受热表面形成低温保护膜，以降低高温主流对部件的热负荷。",
+          "definitionScope": "燃气轮机及其他高温部件表面冷却语境",
+          "occurrences": 14,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "within film cooling holes/slots, Inverse Problems in Science and Engineering, 13:1, 79-98, DOI:",
+          "contextBefore": "icle: M. Silieti , E. Divo & A. J. Kassab (2005) An inverse boundary element method/ genetic algorithm based approach for retrieval of multi-dimensional heat transfer coefficients",
+          "contextAfter": "10.1080/10682760412331284363 To link to this article: https://doi.org/10.1080/10682760412331284363 Published online: 22 Aug 2006. Submit your article to this journal Article",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "表面热流",
+          "canonicalNameEn": "surface heat flux",
+          "phrases": [
+            "surface heat flux",
+            "heat flux",
+            "表面热流",
+            "热流密度"
+          ],
+          "category": "physical_quantity",
+          "definition": "单位面积表面上的传热速率，方向和正负号约定需由来源限定。",
+          "definitionScope": "传热、热边界与逆热传导问题",
+          "unit": "W/m²",
+          "quantityKind": "heat_flux",
+          "occurrences": 5,
+          "page": 2,
+          "locator": "第 2 页 · 正文词项",
+          "quote": "amenable to measurement, while the temperature and surface heat flux distributions are",
+          "contextBefore": "e methodology is developed as a means of determining heat transfer coefficient distributions in film cooling holes/slots. Thermal conditions are over-specified at exposed surfaces",
+          "contextAfter": "unknown at the film cooling hole/slot walls. The latter are determined in an iterative manner by solving an inverse problem whose objective is to adjust the film-cooling hole/slo",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "传热系数",
+          "canonicalNameEn": "heat transfer coefficient",
+          "phrases": [
+            "heat transfer coefficient",
+            "heat-transfer coefficient",
+            "传热系数"
+          ],
+          "category": "physical_quantity",
+          "definition": "表征流体与壁面之间对流换热强度的比例系数。",
+          "definitionScope": "对流换热与气膜冷却语境",
+          "unit": "W/(m²·K)",
+          "quantityKind": "heat_transfer_coefficient",
+          "occurrences": 5,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "algorithm based approach for retrieval of multidimensional heat transfer coefficients within film",
+          "contextBefore": "oblems in Science and Engineering ISSN: 1741-5977 (Print) 1741-5985 (Online) Journal homepage: https://www.tandfonline.com/loi/gipe20 An inverse boundary element method/genetic",
+          "contextAfter": "cooling holes/slots M. Silieti , E. Divo & A. J. Kassab To cite this article: M. Silieti , E. Divo & A. J. Kassab (2005) An inverse boundary element method/ genetic algorithm bas",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "边界元法",
+          "canonicalNameEn": "boundary element method",
+          "phrases": [
+            "boundary element method",
+            "bem",
+            "边界元法"
+          ],
+          "category": "method_model",
+          "definition": "通过边界积分方程将域内问题转化为边界离散求解的数值方法。",
+          "definitionScope": "势问题、传热与相关边值问题",
+          "occurrences": 4,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "An inverse boundary element method/genetic",
+          "contextBefore": "Inverse Problems in Science and Engineering ISSN: 1741-5977 (Print) 1741-5985 (Online) Journal homepage: https://www.tandfonline.com/loi/gipe20",
+          "contextAfter": "algorithm based approach for retrieval of multidimensional heat transfer coefficients within film cooling holes/slots M. Silieti , E. Divo & A. J. Kassab To cite this article: M.",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "表面温度",
+          "canonicalNameEn": "surface temperature",
+          "phrases": [
+            "surface temperature",
+            "wall temperature",
+            "表面温度",
+            "壁面温度"
+          ],
+          "category": "physical_quantity",
+          "definition": "固体或流体边界表面处的温度状态量。",
+          "definitionScope": "热边界、热测量与传热反演问题",
+          "unit": "K",
+          "quantityKind": "thermodynamic_temperature",
+          "occurrences": 3,
+          "page": 2,
+          "locator": "第 2 页 · 正文词项",
+          "quote": "surface temperature downstream of the cooling slot is to be measured or computed.",
+          "contextBefore": "temperature environment to protect that surface not only in the immediate region of injection but also in the downstream region [1]. To define film cooling effectiveness ð\u0001Þ, the",
+          "contextAfter": "*Corresponding author. Email: kassab@mail.ucf.edu Inverse Problems in Science and Engineering ISSN 1741-5977 print: ISSN 1741-5985 online ß 2005 Taylor & Francis Ltd http://w",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "气膜冷却效率",
+          "canonicalNameEn": "film cooling effectiveness",
+          "phrases": [
+            "film cooling effectiveness",
+            "adiabatic effectiveness",
+            "气膜冷却效率",
+            "气膜效率"
+          ],
+          "category": "performance_metric",
+          "definition": "用于量化气膜对受热表面温度保护效果的无量纲指标，具体定义与温度基准需由来源限定。",
+          "definitionScope": "气膜冷却实验、数值模拟与预测模型",
+          "unit": "1",
+          "quantityKind": "dimensionless_ratio",
+          "occurrences": 2,
+          "page": 2,
+          "locator": "第 2 页 · 正文词项",
+          "quote": "To define film cooling effectiveness ð\u0001Þ, the",
+          "contextBefore": "ete locations along a surface exposed to a high temperature environment to protect that surface not only in the immediate region of injection but also in the downstream region [1].",
+          "contextAfter": "surface temperature downstream of the cooling slot is to be measured or computed. *Corresponding author. Email: kassab@mail.ucf.edu Inverse Problems in Science and Engineering",
+          "confidence": 0.82
+        }
+      ],
+      "termCount": 6,
+      "anchorCount": 7,
+      "caseCount": 1,
+      "license": "项目内部研究与验证",
+      "sourceVersion": "sha256:892f39e92c4abd34",
+      "pipelineVersion": "paper-rule-v2",
+      "importedAt": "2026-08-18T03:19:58.234Z",
+      "conversionStatus": "generated"
+    },
+    {
+      "id": "DOC-PAPER-93B085D5BA",
+      "title": "A machine learning approach to quantify the film cooling superposition effect for effusion cooling structures",
+      "citation": "Li Yang",
+      "year": 2021,
+      "fileName": "A machine learning approach to quantify the film cooling superposition.pdf",
+      "sourcePath": "A machine learning approach to quantify the film cooling superposition.pdf",
+      "sourceType": "pdf",
+      "sourceHash": "1312e585fe70c57bac2dfa489c76c3b2f7f07e46d6ec55cd24c255804b0fd424",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 12,
+      "bytes": 12444156,
+      "extractedCharacters": 15035,
+      "abstractPreview": "",
+      "textPreview": "International Journal of Thermal Sciences 162 (2021) 106774\n\n Contents lists available at ScienceDirect\n\n International Journal of Thermal Sciences\n journal homepage: http://www.elsevier.com/locate/ijts\n\nA machine learning approach to quantify the film cooling superposition\neffect for effusion cooling structures\nLi Yang a, Wei Dai a, Yu Rao a, *, Minking K. Chyu b\na\n School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China\nb\n Department of Mechanical Engineering and Material Science, University of Pittsburgh, Pittsburgh, PA, PA 15261, USA\n\nA R T I C L E I N F O A B S T R A C T\n\nKeywords: Effusion cooling has been recognized as the next generation of cooling technologies for gas turbine engines.\nEffusion cooling Concurrent effusion cooling configurations generally consist of a large number of film cooling holes to form full\nConvolution coverage coolant films on the protected surfaces. Coolant superposition effect consequently became a dominating\nHeat transfer\n factor for effusion cooling, and increased the difficulty to correlate the effectiveness with geometric parameters.\nCoolant superposition\n This study proposed a machine learning approach using t",
+      "termCandidates": [
+        {
+          "canonicalNameZh": "气膜冷却",
+          "canonicalNameEn": "film cooling",
+          "phrases": [
+            "film cooling",
+            "film-cooling",
+            "气膜冷却"
+          ],
+          "category": "physical_phenomenon",
+          "definition": "通过冷却孔在受热表面形成低温保护膜，以降低高温主流对部件的热负荷。",
+          "definitionScope": "燃气轮机及其他高温部件表面冷却语境",
+          "occurrences": 26,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "A machine learning approach to quantify the film cooling superposition",
+          "contextBefore": "Thermal Sciences 162 (2021) 106774 Contents lists available at ScienceDirect International Journal of Thermal Sciences journal homepage: http://www.elsevier.com/locate/ijts",
+          "contextAfter": "effect for effusion cooling structures Li Yang a, Wei Dai a, Yu Rao a, *, Minking K. Chyu b a School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, 200240, Ch",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "机器学习",
+          "canonicalNameEn": "machine learning",
+          "phrases": [
+            "machine learning",
+            "机器学习"
+          ],
+          "category": "method_model",
+          "definition": "从数据中学习映射关系或结构规律，并用于预测、分类、生成或决策的方法体系。",
+          "definitionScope": "工程数据建模与设计辅助",
+          "occurrences": 8,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "A machine learning approach to quantify the film cooling superposition",
+          "contextBefore": "Thermal Sciences 162 (2021) 106774 Contents lists available at ScienceDirect International Journal of Thermal Sciences journal homepage: http://www.elsevier.com/locate/ijts",
+          "contextAfter": "effect for effusion cooling structures Li Yang a, Wei Dai a, Yu Rao a, *, Minking K. Chyu b a School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, 200240, Ch",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "涡轮叶片",
+          "canonicalNameEn": "turbine blade",
+          "phrases": [
+            "turbine blade",
+            "gas turbine blade",
+            "涡轮叶片"
+          ],
+          "category": "component",
+          "definition": "涡轮级中从高温高压工质获取功或引导流动的叶片部件。",
+          "definitionScope": "燃气轮机与航空发动机涡轮部件",
+          "occurrences": 3,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "including combustors liners, turbine blades and turbine endwall.",
+          "contextBefore": "g tool to regress the adiabatic cooling effectiveness effusion cooling. Additional capability of this method could be exploited in other film cooling sections in turbine engines,",
+          "contextAfter": "effusion cooling. Eckert et al. [5] compared convection cooling, tran­ 1. Introduction spiration cooling and film cooling using air as the coolant, and concluded that transpira",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "气膜冷却效率",
+          "canonicalNameEn": "film cooling effectiveness",
+          "phrases": [
+            "film cooling effectiveness",
+            "adiabatic effectiveness",
+            "气膜冷却效率",
+            "气膜效率"
+          ],
+          "category": "performance_metric",
+          "definition": "用于量化气膜对受热表面温度保护效果的无量纲指标，具体定义与温度基准需由来源限定。",
+          "definitionScope": "气膜冷却实验、数值模拟与预测模型",
+          "unit": "1",
+          "quantityKind": "dimensionless_ratio",
+          "occurrences": 1,
+          "page": 2,
+          "locator": "第 2 页 · 正文词项",
+          "quote": "coefficients and the adiabatic film cooling effectiveness generally non-linear mappings between data was applied in different aspects of",
+          "contextBefore": "ears to aid the design and research. vious literature. A key finding of this effort was that the heat transfer The intelligent approximation ability of machine learning to regress",
+          "contextAfter": "increased with streamwise development and increased with increasing film cooling. One important use was to edit the turbulence model based blowing ratio. Most recently, metallic ad",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "表面温度",
+          "canonicalNameEn": "surface temperature",
+          "phrases": [
+            "surface temperature",
+            "wall temperature",
+            "表面温度",
+            "壁面温度"
+          ],
+          "category": "physical_quantity",
+          "definition": "固体或流体边界表面处的温度状态量。",
+          "definitionScope": "热边界、热测量与传热反演问题",
+          "unit": "K",
+          "quantityKind": "thermodynamic_temperature",
+          "occurrences": 1,
+          "page": 2,
+          "locator": "第 2 页 · 正文词项",
+          "quote": "Ts external surface temperature of the effusion plate, [K] ε logic value representing hole distribution, [− ]",
+          "contextBefore": "d by simulations and used as Tc coolant inlet temperature, [K] the reference to calculate relative errors, [− ] Tg mainstream inlet temperature, [K] ξ convolution variable, [− ]",
+          "contextAfter": "t thickness of the effusion plate, [mm] ρc density of coolant air, [kg/m3] si streamwise sample size, [mm] ρg density of hot gas, [kg/m3] sj spanwise sample size, [mm] σ relativ",
+          "confidence": 0.82
+        }
+      ],
+      "termCount": 5,
+      "anchorCount": 6,
+      "caseCount": 1,
+      "license": "项目内部研究与验证",
+      "sourceVersion": "sha256:1312e585fe70c57b",
+      "pipelineVersion": "paper-rule-v2",
+      "importedAt": "2026-08-18T03:19:58.234Z",
+      "conversionStatus": "generated"
+    },
+    {
+      "id": "DOC-PAPER-FBF1036E9D",
+      "title": "A deep learning algorithm for solving PDE",
+      "citation": "2018 · PDF 论文",
+      "year": 2018,
+      "fileName": "A deep learning algorithm for solving PDE.pdf",
+      "sourcePath": "A deep learning algorithm for solving PDE.pdf",
+      "sourceType": "pdf",
+      "sourceHash": "764d4ed468c2b676c81fd56e24dd628db71c0dd4cd1df1768a8aac81dbbcf8d4",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 31,
+      "bytes": 6306404,
+      "extractedCharacters": 13175,
+      "abstractPreview": "",
+      "textPreview": "DGM: A deep learning algorithm for solving partial differential\n equations\n Justin Sirignano∗ and Konstantinos Spiliopoulos†‡§\n September 7, 2018\n\n Abstract\n\narXiv:1708.07469v5 [q-fin.MF] 5 Sep 2018\n High-dimensional PDEs have been a longstanding computational challenge. We propose to solve highdimensional PDEs by approximating the solution with a deep neural network which is trained to satisfy\n the differential operator, initial condition, and boundary conditions. Our algorithm is meshfree, which is\n key since meshes become infeasible in higher dimensions. Instead of forming a mesh, the neural network\n is trained on batches of randomly sampled time and space points. The algorithm is tested on a class of\n high-dimensional free boundary PDEs, which we are able to accurately solve in up to 200 dimensions.\n The algorithm is also tested on a high-dimensional Hamilton-Jacobi-Bellman PDE and Burgers’ equation.\n The deep learning algorithm approximates the general solution to the Burgers’ equation for a continuum\n of different boundary conditions and physical conditions (which can be viewed as a high-dimensional\n space). We call the algorithm a “Deep Galerkin Method (DGM)” since it is sim",
+      "termCandidates": [
+        {
+          "canonicalNameZh": "偏微分方程",
+          "canonicalNameEn": "partial differential equation",
+          "phrases": [
+            "partial differential equation",
+            "pde",
+            "偏微分方程"
+          ],
+          "category": "method_model",
+          "definition": "包含多变量函数及其偏导数的方程，用于描述连续介质中的空间—时间演化规律。",
+          "definitionScope": "流体、传热与其他连续介质问题",
+          "occurrences": 47,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "High-dimensional PDEs have been a longstanding computational challenge.",
+          "contextBefore": "g algorithm for solving partial differential equations Justin Sirignano∗ and Konstantinos Spiliopoulos†‡§ September 7, 2018 Abstract arXiv:1708.07469v5 [q-fin.MF] 5 Sep 2018",
+          "contextAfter": "We propose to solve highdimensional PDEs by approximating the solution with a deep neural network which is trained to satisfy the differential operator, initial condition, and bo",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "深度学习",
+          "canonicalNameEn": "deep learning",
+          "phrases": [
+            "deep learning",
+            "deep neural network",
+            "深度学习"
+          ],
+          "category": "method_model",
+          "definition": "利用多层神经网络学习数据表征与复杂映射关系的机器学习方法。",
+          "definitionScope": "工程代理模型、场预测与参数反演",
+          "occurrences": 16,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "DGM: A deep learning algorithm for solving partial differential",
+          "contextBefore": "",
+          "contextAfter": "equations Justin Sirignano∗ and Konstantinos Spiliopoulos†‡§ September 7, 2018 Abstract arXiv:1708.07469v5 [q-fin.MF] 5 Sep 2018 High-dimensional PDEs have been a longstandi",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "机器学习",
+          "canonicalNameEn": "machine learning",
+          "phrases": [
+            "machine learning",
+            "机器学习"
+          ],
+          "category": "method_model",
+          "definition": "从数据中学习映射关系或结构规律，并用于预测、分类、生成或决策的方法体系。",
+          "definitionScope": "工程数据建模与设计辅助",
+          "occurrences": 4,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "Galerkin method, but with several key changes using ideas from machine learning.",
+          "contextBefore": "ble when the dimension d becomes even moderately large. We propose to solve high-dimensional PDEs using a meshfree deep learning algorithm. The method is similar in spirit to the",
+          "contextAfter": "The Galerkin method is a widely-used computational method which seeks a reduced-form solution to a PDE as a linear combination of basis functions. The deep learning algorithm, o",
+          "confidence": 0.82
+        }
+      ],
+      "termCount": 3,
+      "anchorCount": 3,
+      "caseCount": 0,
+      "license": "项目内部研究与验证",
+      "sourceVersion": "sha256:764d4ed468c2b676",
+      "pipelineVersion": "paper-rule-v2",
+      "importedAt": "2026-08-18T03:19:58.234Z",
+      "conversionStatus": "generated"
+    },
+    {
+      "id": "DOC-PAPER-853CBACE3D",
+      "title": "Recent advances in film cooling enhancement: A review",
+      "citation": "Jingzhou ZHANG",
+      "year": 2020,
+      "fileName": "气膜综述.pdf",
+      "sourcePath": "气膜综述.pdf",
+      "sourceType": "pdf",
+      "sourceHash": "1329db533566995c4b5eec4a221393ab5c84a7c83e3b08f203c3551c1a61df42",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 18,
+      "bytes": 6610529,
+      "extractedCharacters": 12081,
+      "abstractPreview": "",
+      "textPreview": "Chinese Journal of Aeronautics, (2020), 33(4): 1119–1136\n\n Chinese Society of Aeronautics and Astronautics\n & Beihang University\n Chinese Journal of Aeronautics\n cja@buaa.edu.cn\n www.sciencedirect.com\n\nREVIEW ARTICLE\n\nRecent advances in film cooling enhancement:\nA review\nJingzhou ZHANG *, Shengchang ZHANG, Chunhua WANG, Xiaoming TAN\n\nJiangsu Province Key Laboratory of Aerospace Power System, College of Energy and Power Engineering, Nanjing University\nof Aeronautics and Astronautics, Nanjing 210016, China\n\nReceived 15 March 2019; revised 13 May 2019; accepted 10 November 2019\nAvailable online 19 March 2020\n\n KEYWORDS Abstract Film cooling is an indispensable scheme in the design of highly-efficient cooling configActive strategy; urations to satisfy the thermal protection requirement of turbine hot section components. During\n Cooling capacity; the last few decades, vast efforts have been paid on the discrete-hole film cooling enhancement.\n Discrete-hole film cooling; In this paper, some of the recent literatures related to the passive strategies (such as shaped film\n Film cooling enhancement; cooling holes, upstream ramps, shallow trenches, mesh-fed slots) and the active strategies (",
+      "termCandidates": [
+        {
+          "canonicalNameZh": "气膜冷却",
+          "canonicalNameEn": "film cooling",
+          "phrases": [
+            "film cooling",
+            "film-cooling",
+            "气膜冷却"
+          ],
+          "category": "physical_phenomenon",
+          "definition": "通过冷却孔在受热表面形成低温保护膜，以降低高温主流对部件的热负荷。",
+          "definitionScope": "燃气轮机及其他高温部件表面冷却语境",
+          "occurrences": 34,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "Recent advances in film cooling enhancement:",
+          "contextBefore": ", 33(4): 1119–1136 Chinese Society of Aeronautics and Astronautics & Beihang University Chinese Journal of Aeronautics cja@buaa.edu.cn www.sciencedirect.com REVIEW ARTICLE",
+          "contextAfter": "A review Jingzhou ZHANG *, Shengchang ZHANG, Chunhua WANG, Xiaoming TAN Jiangsu Province Key Laboratory of Aerospace Power System, College of Energy and Power Engineering, Nanjing",
+          "confidence": 0.82
+        },
+        {
+          "canonicalNameZh": "气膜冷却效率",
+          "canonicalNameEn": "film cooling effectiveness",
+          "phrases": [
+            "film cooling effectiveness",
+            "adiabatic effectiveness",
+            "气膜冷却效率",
+            "气膜效率"
+          ],
+          "category": "performance_metric",
+          "definition": "用于量化气膜对受热表面温度保护效果的无量纲指标，具体定义与温度基准需由来源限定。",
+          "definitionScope": "气膜冷却实验、数值模拟与预测模型",
+          "unit": "1",
+          "quantityKind": "dimensionless_ratio",
+          "occurrences": 4,
+          "page": 3,
+          "locator": "第 3 页 · 正文词项",
+          "quote": "Shaped film cooling holes batic film cooling effectiveness of fan-shaped hole, even on a",
+          "contextBefore": "om- 3. Passive strategies for film cooling enhancement plicated multi-parameter influence presents an extreme complicity in the accurate correlations for predicting the adia- 3.1.",
+          "contextAfter": "simply flat surface, making it still attractive to the researchers recently.39–41 Of particular is the multi-parameter optimization One of the most inspiring achievements in the",
+          "confidence": 0.82
+        }
+      ],
+      "termCount": 2,
+      "anchorCount": 3,
+      "caseCount": 1,
+      "license": "项目内部研究与验证",
+      "sourceVersion": "sha256:1329db533566995c",
+      "pipelineVersion": "paper-rule-v2",
+      "importedAt": "2026-08-18T03:19:58.234Z",
+      "conversionStatus": "generated"
+    },
+    {
+      "id": "DOC-PAPER-865B11304B",
+      "title": "2019 Contrastive Representation Distillation",
+      "citation": "2020 · PDF 论文",
+      "year": 2020,
+      "fileName": "2019_Contrastive Representation Distillation.pdf",
+      "sourcePath": "2019_Contrastive Representation Distillation.pdf",
+      "sourceType": "pdf",
+      "sourceHash": "e5ca01a530c293df7ddb823abb9910054855a041da727ce960561566063b6eff",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 19,
+      "bytes": 6173245,
+      "extractedCharacters": 21327,
+      "abstractPreview": "",
+      "textPreview": "Published as a conference paper at ICLR 2020\n\n C ONTRASTIVE R EPRESENTATION D ISTILLATION\n Yonglong Tian Dilip Krishnan Phillip Isola\n MIT CSAIL Google Research MIT CSAIL\n yonglong@mit.edu dilipkay@google.com phillipi@mit.edu\n\n A BSTRACT\n\n Often we wish to transfer representational knowledge from one neural network to\n\narXiv:1910.10699v2 [cs.LG] 18 Jan 2020\n another. Examples include distilling a large network into a smaller one, transferring\n knowledge from one sensory modality to a second, or ensembling a collection of\n models into a single estimator. Knowledge distillation, the standard approach to\n these problems, minimizes the KL divergence between the probabilistic outputs of a\n teacher and student network. We demonstrate that this objective ignores important\n structural knowledge of the teacher network. This motivates an alternative objective\n by which we train a student to capture significantly more information in the\n teacher’s representation of the data. We formulate this objective as contrastive\n learning. Experiments demonstrate that our resulting new objective outperforms\n knowledge distillation and other cutting-edge distillers on a variety of knowledge\n transfer task",
+      "termCandidates": [
+        {
+          "canonicalNameZh": "深度学习",
+          "canonicalNameEn": "deep learning",
+          "phrases": [
+            "deep learning",
+            "deep neural network",
+            "深度学习"
+          ],
+          "category": "method_model",
+          "definition": "利用多层神经网络学习数据表征与复杂映射关系的机器学习方法。",
+          "definitionScope": "工程代理模型、场预测与参数反演",
+          "occurrences": 1,
+          "page": 1,
+          "locator": "第 1 页 · 正文词项",
+          "quote": "Knowledge distillation (KD) transfers knowledge from one deep learning model (the teacher) to",
+          "contextBefore": "r. Our method sets a new state-of-the-art in many transfer tasks, and sometimes even outperforms the teacher network when combined with knowledge distillation. 1 I NTRODUCTION",
+          "contextAfter": "another (the student). The objective originally proposed by Hinton et al. (2015) minimizes the KL divergence between the teacher and student outputs. This formulation makes intui",
+          "confidence": 0.82
+        }
+      ],
+      "termCount": 1,
+      "anchorCount": 1,
+      "caseCount": 0,
+      "license": "项目内部研究与验证",
+      "sourceVersion": "sha256:e5ca01a530c293df",
+      "pipelineVersion": "paper-rule-v2",
+      "importedAt": "2026-08-18T03:19:58.234Z",
+      "conversionStatus": "generated"
+    },
+    {
+      "id": "DOC-DEMO-01",
+      "title": "基于伴随方法的跨声速涡轮叶型优化",
+      "citation": "Demo Paper 01 · Journal of Turbomachinery",
+      "year": 2024,
+      "fileName": "paper-01-transonic-optimization.pdf",
+      "status": "reviewing",
+      "parseProgress": 100,
+      "pages": 14,
+      "anchorCount": 68,
+      "caseCount": 2,
+      "termCount": 31,
+      "license": "项目内部评审",
+      "sourceVersion": "sha256:5ba256…"
+    },
+    {
+      "id": "DOC-DEMO-02",
+      "title": "端区造型对高负荷涡轮叶栅二次流损失的影响",
+      "citation": "Demo Paper 02 · Aerospace Science and Technology",
+      "year": 2023,
+      "fileName": "paper-02-endwall-contouring.pdf",
+      "status": "reviewing",
+      "parseProgress": 100,
+      "pages": 12,
+      "anchorCount": 54,
+      "caseCount": 3,
+      "termCount": 28,
+      "license": "项目内部评审",
+      "sourceVersion": "sha256:744a20…"
+    },
+    {
+      "id": "DOC-DEMO-03",
+      "title": "攻角变化下涡轮叶栅气动性能试验研究",
+      "citation": "Demo Paper 03 · Experimental Thermal and Fluid Science",
+      "year": 2022,
+      "fileName": "paper-03-incidence-test.pdf",
+      "status": "approved",
+      "parseProgress": 100,
+      "pages": 10,
+      "anchorCount": 47,
+      "caseCount": 5,
+      "termCount": 24,
+      "license": "项目内部评审",
+      "sourceVersion": "sha256:0c41bd…"
+    },
+    {
+      "id": "DOC-DEMO-04",
+      "title": "不同湍流模型对跨声速涡轮流场预测的比较",
+      "citation": "Demo Paper 04 · Chinese Journal of Aeronautics",
+      "year": 2021,
+      "fileName": "paper-04-turbulence-models.pdf",
+      "status": "needs_resolution",
+      "parseProgress": 100,
+      "pages": 16,
+      "anchorCount": 72,
+      "caseCount": 4,
+      "termCount": 33,
+      "license": "项目内部评审",
+      "sourceVersion": "sha256:72eb1f…"
+    },
+    {
+      "id": "DOC-DEMO-05",
+      "title": "叶尖间隙泄漏流动及损失机理",
+      "citation": "Demo Paper 05 · Flow, Turbulence and Combustion",
+      "year": 2020,
+      "fileName": "paper-05-tip-leakage.pdf",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 13,
+      "anchorCount": 39,
+      "caseCount": 2,
+      "termCount": 21,
+      "license": "项目内部评审",
+      "sourceVersion": "sha256:b8d382…"
+    },
+    {
+      "id": "DOC-DEMO-06",
+      "title": "涡轮叶片前缘冷却孔布置优化",
+      "citation": "Demo Paper 06 · Applied Thermal Engineering",
+      "year": 2024,
+      "fileName": "paper-06-leading-edge-cooling.pdf",
+      "status": "parsed",
+      "parseProgress": 100,
+      "pages": 15,
+      "anchorCount": 44,
+      "caseCount": 3,
+      "termCount": 26,
+      "license": "项目内部评审",
+      "sourceVersion": "sha256:49d67d…"
+    },
+    {
+      "id": "DOC-DEMO-07",
+      "title": "多工况约束下的涡轮叶型参数化设计",
+      "citation": "Demo Paper 07 · Energy",
+      "year": 2023,
+      "fileName": "paper-07-multipoint-design.pdf",
+      "status": "parsing",
+      "parseProgress": 76,
+      "pages": 11,
+      "anchorCount": 19,
+      "caseCount": 0,
+      "termCount": 12,
+      "license": "项目内部评审",
+      "sourceVersion": "sha256:c140d0…"
+    },
+    {
+      "id": "DOC-DEMO-08",
+      "title": "高压涡轮叶栅尾缘激波结构与损失关联",
+      "citation": "Demo Paper 08 · Physics of Fluids",
+      "year": 2022,
+      "fileName": "paper-08-trailing-edge-shock.pdf",
+      "status": "parsing",
+      "parseProgress": 42,
+      "pages": 12,
+      "anchorCount": 8,
+      "caseCount": 0,
+      "termCount": 7,
+      "license": "项目内部评审",
+      "sourceVersion": "sha256:2b0eb3…"
+    },
+    {
+      "id": "DOC-DEMO-09",
+      "title": "基于代理模型的涡轮叶片气热耦合优化",
+      "citation": "Demo Paper 09 · International Journal of Heat and Mass Transfer",
+      "year": 2021,
+      "fileName": "paper-09-aerothermal-surrogate.pdf",
+      "status": "queued",
+      "parseProgress": 0,
+      "pages": 18,
+      "anchorCount": 0,
+      "caseCount": 0,
+      "termCount": 0,
+      "license": "项目内部评审",
+      "sourceVersion": "sha256:3bf225…"
+    },
+    {
+      "id": "DOC-DEMO-10",
+      "title": "考虑制造偏差的涡轮叶片鲁棒优化",
+      "citation": "Demo Paper 10 · Structural and Multidisciplinary Optimization",
+      "year": 2020,
+      "fileName": "paper-10-robust-design.pdf",
+      "status": "queued",
+      "parseProgress": 0,
+      "pages": 14,
+      "anchorCount": 0,
+      "caseCount": 0,
+      "termCount": 0,
+      "license": "项目内部评审",
+      "sourceVersion": "sha256:d88981…"
+    }
+  ],
+  "terms": [
+    {
+      "id": "TT-METHOD-MODEL-70EB54EC78",
+      "canonicalNameZh": "逆热传导",
+      "canonicalNameEn": "inverse heat conduction",
+      "category": "method_model",
+      "symbol": null,
+      "aliases": [],
+      "definition": "依据内部或边界温度等观测反演未知热边界条件或热物性参数的方法。",
+      "definitionScope": "逆热传导问题及其数值反演方法",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-5EB0DB6389",
+        "EVD-AUTO-A42E1E3464"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 7,
+      "sourceDocumentIds": [
+        "DOC-PAPER-406106091B",
+        "DOC-PAPER-E20B506D8C"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-406106091B": 5,
+        "DOC-PAPER-E20B506D8C": 2
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-METHOD-MODEL-603C2079AE",
+      "canonicalNameZh": "长短期记忆网络",
+      "canonicalNameEn": "long short-term memory",
+      "category": "method_model",
+      "symbol": null,
+      "aliases": [],
+      "definition": "通过门控状态机制建模序列长期依赖关系的循环神经网络。",
+      "definitionScope": "序列预测与时空工程数据建模",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-936DC6D135"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 2,
+      "sourceDocumentIds": [
+        "DOC-PAPER-1B00DFB58F"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-1B00DFB58F": 2
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-METHOD-MODEL-C19A60CBDE",
+      "canonicalNameZh": "物理信息神经网络",
+      "canonicalNameEn": "physics-informed neural network",
+      "category": "method_model",
+      "symbol": null,
+      "aliases": [],
+      "definition": "将控制方程、边界条件等物理约束纳入神经网络训练目标的建模方法。",
+      "definitionScope": "偏微分方程求解与工程场重建",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-84D42C3152"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 25,
+      "sourceDocumentIds": [
+        "DOC-PAPER-62BCD27093"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-62BCD27093": 25
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-METHOD-MODEL-2E8701DC45",
+      "canonicalNameZh": "边界元法",
+      "canonicalNameEn": "boundary element method",
+      "category": "method_model",
+      "symbol": null,
+      "aliases": [],
+      "definition": "通过边界积分方程将域内问题转化为边界离散求解的数值方法。",
+      "definitionScope": "势问题、传热与相关边值问题",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-3F3144B8B4"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 4,
+      "sourceDocumentIds": [
+        "DOC-PAPER-7A2449F821"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-7A2449F821": 4
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-PHYSICAL-QUANTITY-74B3C23FBB",
+      "canonicalNameZh": "传热系数",
+      "canonicalNameEn": "heat transfer coefficient",
+      "category": "physical_quantity",
+      "symbol": null,
+      "aliases": [],
+      "definition": "表征流体与壁面之间对流换热强度的比例系数。",
+      "definitionScope": "对流换热与气膜冷却语境",
+      "unit": "W/(m²·K)",
+      "quantityKind": "heat_transfer_coefficient",
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-0598DF63F0",
+        "EVD-AUTO-9800E2DF7D",
+        "EVD-AUTO-6CBC4261EF"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 7,
+      "sourceDocumentIds": [
+        "DOC-PAPER-7A2449F821",
+        "DOC-PAPER-406106091B",
+        "DOC-PAPER-E20B506D8C"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-7A2449F821": 5,
+        "DOC-PAPER-406106091B": 1,
+        "DOC-PAPER-E20B506D8C": 1
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-PHYSICAL-QUANTITY-18ED85455F",
+      "canonicalNameZh": "表面热流",
+      "canonicalNameEn": "surface heat flux",
+      "category": "physical_quantity",
+      "symbol": null,
+      "aliases": [],
+      "definition": "单位面积表面上的传热速率，方向和正负号约定需由来源限定。",
+      "definitionScope": "传热、热边界与逆热传导问题",
+      "unit": "W/m²",
+      "quantityKind": "heat_flux",
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-72D9A3DE36",
+        "EVD-AUTO-C4A827F996",
+        "EVD-AUTO-285DB9EF87"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 32,
+      "sourceDocumentIds": [
+        "DOC-PAPER-7A2449F821",
+        "DOC-PAPER-406106091B",
+        "DOC-PAPER-E20B506D8C"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-7A2449F821": 5,
+        "DOC-PAPER-406106091B": 23,
+        "DOC-PAPER-E20B506D8C": 4
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-PHYSICAL-QUANTITY-9FBE12238B",
+      "canonicalNameZh": "表面温度",
+      "canonicalNameEn": "surface temperature",
+      "category": "physical_quantity",
+      "symbol": null,
+      "aliases": [],
+      "definition": "固体或流体边界表面处的温度状态量。",
+      "definitionScope": "热边界、热测量与传热反演问题",
+      "unit": "K",
+      "quantityKind": "thermodynamic_temperature",
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-5F88572DA2",
+        "EVD-AUTO-92DD69C2BA",
+        "EVD-AUTO-C5AA6E8606"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 11,
+      "sourceDocumentIds": [
+        "DOC-PAPER-93B085D5BA",
+        "DOC-PAPER-7A2449F821",
+        "DOC-PAPER-406106091B"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-93B085D5BA": 1,
+        "DOC-PAPER-7A2449F821": 3,
+        "DOC-PAPER-406106091B": 7
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-COMPONENT-02FEE5D93B",
+      "canonicalNameZh": "涡轮叶片",
+      "canonicalNameEn": "turbine blade",
+      "category": "component",
+      "symbol": null,
+      "aliases": [],
+      "definition": "涡轮级中从高温高压工质获取功或引导流动的叶片部件。",
+      "definitionScope": "燃气轮机与航空发动机涡轮部件",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-67A42F8F5F",
+        "EVD-AUTO-B5FA1219BC"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 9,
+      "sourceDocumentIds": [
+        "DOC-PAPER-93B085D5BA",
+        "DOC-PAPER-FF7D8FDAC7"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-93B085D5BA": 3,
+        "DOC-PAPER-FF7D8FDAC7": 6
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-METHOD-MODEL-EC363086AC",
+      "canonicalNameZh": "机器学习",
+      "canonicalNameEn": "machine learning",
+      "category": "method_model",
+      "symbol": null,
+      "aliases": [],
+      "definition": "从数据中学习映射关系或结构规律，并用于预测、分类、生成或决策的方法体系。",
+      "definitionScope": "工程数据建模与设计辅助",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-14017FA95D",
+        "EVD-AUTO-6B1A92FC39",
+        "EVD-AUTO-4C4F6183F6",
+        "EVD-AUTO-0B58E27595",
+        "EVD-AUTO-1A8A89E356"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 23,
+      "sourceDocumentIds": [
+        "DOC-PAPER-FBF1036E9D",
+        "DOC-PAPER-93B085D5BA",
+        "DOC-PAPER-62BCD27093",
+        "DOC-PAPER-FF7D8FDAC7",
+        "DOC-PAPER-1B00DFB58F"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-FBF1036E9D": 4,
+        "DOC-PAPER-93B085D5BA": 8,
+        "DOC-PAPER-62BCD27093": 1,
+        "DOC-PAPER-FF7D8FDAC7": 3,
+        "DOC-PAPER-1B00DFB58F": 7
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-METHOD-MODEL-ABD89F18DE",
+      "canonicalNameZh": "偏微分方程",
+      "canonicalNameEn": "partial differential equation",
+      "category": "method_model",
+      "symbol": null,
+      "aliases": [],
+      "definition": "包含多变量函数及其偏导数的方程，用于描述连续介质中的空间—时间演化规律。",
+      "definitionScope": "流体、传热与其他连续介质问题",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-342C20E91D",
+        "EVD-AUTO-6D2049B953"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 65,
+      "sourceDocumentIds": [
+        "DOC-PAPER-FBF1036E9D",
+        "DOC-PAPER-62BCD27093"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-FBF1036E9D": 47,
+        "DOC-PAPER-62BCD27093": 18
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-PERFORMANCE-METRIC-7019669EEB",
+      "canonicalNameZh": "气膜冷却效率",
+      "canonicalNameEn": "film cooling effectiveness",
+      "category": "performance_metric",
+      "symbol": null,
+      "aliases": [],
+      "definition": "用于量化气膜对受热表面温度保护效果的无量纲指标，具体定义与温度基准需由来源限定。",
+      "definitionScope": "气膜冷却实验、数值模拟与预测模型",
+      "unit": "1",
+      "quantityKind": "dimensionless_ratio",
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-A072A87C51",
+        "EVD-AUTO-78E6F5784D",
+        "EVD-AUTO-2936153FB7",
+        "EVD-AUTO-2207ED0669"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 9,
+      "sourceDocumentIds": [
+        "DOC-PAPER-853CBACE3D",
+        "DOC-PAPER-93B085D5BA",
+        "DOC-PAPER-7A2449F821",
+        "DOC-PAPER-1B00DFB58F"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-853CBACE3D": 4,
+        "DOC-PAPER-93B085D5BA": 1,
+        "DOC-PAPER-7A2449F821": 2,
+        "DOC-PAPER-1B00DFB58F": 2
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+      "canonicalNameZh": "气膜冷却",
+      "canonicalNameEn": "film cooling",
+      "category": "physical_phenomenon",
+      "symbol": null,
+      "aliases": [],
+      "definition": "通过冷却孔在受热表面形成低温保护膜，以降低高温主流对部件的热负荷。",
+      "definitionScope": "燃气轮机及其他高温部件表面冷却语境",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-52B346CC03",
+        "EVD-AUTO-01A89367C3",
+        "EVD-AUTO-DD27A66D00",
+        "EVD-AUTO-875A4E1DE8"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 125,
+      "sourceDocumentIds": [
+        "DOC-PAPER-853CBACE3D",
+        "DOC-PAPER-93B085D5BA",
+        "DOC-PAPER-7A2449F821",
+        "DOC-PAPER-1B00DFB58F"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-853CBACE3D": 34,
+        "DOC-PAPER-93B085D5BA": 26,
+        "DOC-PAPER-7A2449F821": 14,
+        "DOC-PAPER-1B00DFB58F": 51
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-METHOD-MODEL-659E02FDDE",
+      "canonicalNameZh": "深度学习",
+      "canonicalNameEn": "deep learning",
+      "category": "method_model",
+      "symbol": null,
+      "aliases": [],
+      "definition": "利用多层神经网络学习数据表征与复杂映射关系的机器学习方法。",
+      "definitionScope": "工程代理模型、场预测与参数反演",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-AUTO-F3810F4F89",
+        "EVD-AUTO-6B5D465EDC",
+        "EVD-AUTO-E00946BB76",
+        "EVD-AUTO-579ED11B57",
+        "EVD-AUTO-8A78E6B239"
+      ],
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "occurrences": 30,
+      "sourceDocumentIds": [
+        "DOC-PAPER-865B11304B",
+        "DOC-PAPER-FBF1036E9D",
+        "DOC-PAPER-62BCD27093",
+        "DOC-PAPER-FF7D8FDAC7",
+        "DOC-PAPER-1B00DFB58F"
+      ],
+      "sourceOccurrences": {
+        "DOC-PAPER-865B11304B": 1,
+        "DOC-PAPER-FBF1036E9D": 16,
+        "DOC-PAPER-62BCD27093": 3,
+        "DOC-PAPER-FF7D8FDAC7": 9,
+        "DOC-PAPER-1B00DFB58F": 1
+      },
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z",
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "TT-AERO-METRIC-7F2A91C4",
+      "canonicalNameZh": "总压损失系数",
+      "canonicalNameEn": "total pressure loss coefficient",
+      "category": "performance_metric",
+      "symbol": "ω",
+      "aliases": [
+        "驻点压力损失系数",
+        "总压损失"
+      ],
+      "definition": "用于表征叶栅气动总压损失的无量纲性能指标，具体分母与测量位置必须由上下文限定。",
+      "definitionScope": "轴流涡轮叶栅；出口混合面或作者指定测量面",
+      "unit": "1",
+      "quantityKind": "dimensionless_ratio",
+      "relations": [
+        {
+          "type": "MEASURES",
+          "target": "TT-AERO-PHEN-LOSS0001",
+          "label": "表征气动损失"
+        },
+        {
+          "type": "AFFECTED_BY",
+          "target": "TT-AERO-COND-INC0001",
+          "label": "受攻角影响"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-01-P05-FIG06-S02",
+        "EVD-DEMO-03-P07-T01"
+      ],
+      "confidence": 0.94,
+      "reviewStatus": "in_review",
+      "occurrences": 18,
+      "updatedAt": "2026-08-11T15:42:00+08:00"
+    },
+    {
+      "id": "TT-AERO-QTY-MACH0001",
+      "canonicalNameZh": "马赫数",
+      "canonicalNameEn": "Mach number",
+      "category": "physical_quantity",
+      "symbol": "Ma",
+      "aliases": [
+        "马赫数",
+        "Mach数"
+      ],
+      "definition": "流体速度与当地声速之比，是无量纲物理量。",
+      "definitionScope": "可用于进口、出口、等熵或局部流动状态；位置必须单独记录",
+      "unit": "1",
+      "quantityKind": "dimensionless_ratio",
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-DEMO-01-P03-T012"
+      ],
+      "confidence": 0.99,
+      "reviewStatus": "approved",
+      "occurrences": 41,
+      "updatedAt": "2026-08-10T17:05:00+08:00"
+    },
+    {
+      "id": "TT-AERO-COND-INC0001",
+      "canonicalNameZh": "攻角",
+      "canonicalNameEn": "incidence angle",
+      "category": "operating_condition",
+      "symbol": "i",
+      "aliases": [
+        "入射角",
+        "进口攻角"
+      ],
+      "definition": "进口来流方向相对叶型设计进口方向的角度偏差。",
+      "definitionScope": "符号正负约定依论文定义；不得跨来源默认统一",
+      "unit": "deg",
+      "quantityKind": "angle",
+      "relations": [
+        {
+          "type": "AFFECTS",
+          "target": "TT-AERO-METRIC-7F2A91C4",
+          "label": "影响损失系数"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-03-P04-EQ01"
+      ],
+      "confidence": 0.91,
+      "reviewStatus": "needs_resolution",
+      "occurrences": 22,
+      "updatedAt": "2026-08-11T14:18:00+08:00"
+    },
+    {
+      "id": "TT-GEO-PARAM-CHORD0001",
+      "canonicalNameZh": "弦长",
+      "canonicalNameEn": "chord length",
+      "category": "geometry_parameter",
+      "symbol": "c",
+      "aliases": [
+        "叶型弦长",
+        "chord"
+      ],
+      "definition": "叶型前缘点与后缘点之间直线段的长度。",
+      "definitionScope": "二维叶型截面；与轴向弦长区分",
+      "unit": "mm",
+      "quantityKind": "length",
+      "relations": [
+        {
+          "type": "HAS_PARAMETER",
+          "target": "TT-COMP-BLADE0001",
+          "label": "叶片几何参数"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-02-P03-TBL01-R03C02"
+      ],
+      "confidence": 0.98,
+      "reviewStatus": "approved",
+      "occurrences": 14,
+      "updatedAt": "2026-08-09T10:21:00+08:00"
+    },
+    {
+      "id": "TT-GEO-REGION-PS0001",
+      "canonicalNameZh": "压力面",
+      "canonicalNameEn": "pressure side",
+      "category": "surface_region",
+      "symbol": "PS",
+      "aliases": [
+        "叶片压力侧"
+      ],
+      "definition": "叶片表面中静压相对较高的一侧。",
+      "definitionScope": "叶片/叶型表面区域",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [
+        {
+          "type": "PART_OF",
+          "target": "TT-COMP-BLADE0001",
+          "label": "叶片表面区域"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-02-P02-FIG01-A"
+      ],
+      "confidence": 0.97,
+      "reviewStatus": "approved",
+      "occurrences": 27,
+      "updatedAt": "2026-08-08T16:40:00+08:00"
+    },
+    {
+      "id": "TT-GEO-REGION-SS0001",
+      "canonicalNameZh": "吸力面",
+      "canonicalNameEn": "suction side",
+      "category": "surface_region",
+      "symbol": "SS",
+      "aliases": [
+        "叶片吸力侧"
+      ],
+      "definition": "叶片表面中静压相对较低的一侧。",
+      "definitionScope": "叶片/叶型表面区域",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [
+        {
+          "type": "PART_OF",
+          "target": "TT-COMP-BLADE0001",
+          "label": "叶片表面区域"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-02-P02-FIG01-B"
+      ],
+      "confidence": 0.97,
+      "reviewStatus": "approved",
+      "occurrences": 29,
+      "updatedAt": "2026-08-08T16:42:00+08:00"
+    },
+    {
+      "id": "TT-METHOD-RANS0001",
+      "canonicalNameZh": "雷诺平均纳维–斯托克斯方法",
+      "canonicalNameEn": "Reynolds-averaged Navier–Stokes method",
+      "category": "method_model",
+      "symbol": "RANS",
+      "aliases": [
+        "RANS方法",
+        "雷诺平均方法"
+      ],
+      "definition": "对瞬时纳维–斯托克斯方程进行雷诺平均并对湍流关联项建模的数值方法。",
+      "definitionScope": "工程湍流数值模拟",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-DEMO-04-P04-T02"
+      ],
+      "confidence": 0.96,
+      "reviewStatus": "approved",
+      "occurrences": 34,
+      "updatedAt": "2026-08-07T11:34:00+08:00"
+    },
+    {
+      "id": "TT-METHOD-SSTKW0001",
+      "canonicalNameZh": "SST k–ω 湍流模型",
+      "canonicalNameEn": "SST k–omega turbulence model",
+      "category": "method_model",
+      "symbol": "SST k–ω",
+      "aliases": [
+        "SST模型",
+        "Menter SST"
+      ],
+      "definition": "结合近壁 k–ω 与远场 k–ε 特性的两方程涡黏性湍流模型。",
+      "definitionScope": "RANS/URANS；具体实现和壁面处理需记录版本",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [
+        {
+          "type": "APPLIES_TO",
+          "target": "TT-METHOD-RANS0001",
+          "label": "用于RANS闭合"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-04-P05-T01"
+      ],
+      "confidence": 0.95,
+      "reviewStatus": "in_review",
+      "occurrences": 16,
+      "updatedAt": "2026-08-11T09:56:00+08:00"
+    },
+    {
+      "id": "TT-AERO-PHEN-SHOCK0001",
+      "canonicalNameZh": "激波",
+      "canonicalNameEn": "shock wave",
+      "category": "physical_phenomenon",
+      "symbol": null,
+      "aliases": [
+        "压缩激波",
+        "尾缘激波"
+      ],
+      "definition": "超声速流动中流动参数发生强烈、近似不连续变化的压缩波。",
+      "definitionScope": "可压缩流动；位置和类型需由Observation限定",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [
+        {
+          "type": "AFFECTS",
+          "target": "TT-AERO-METRIC-7F2A91C4",
+          "label": "引起总压损失"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-01-P07-FIG09"
+      ],
+      "confidence": 0.89,
+      "reviewStatus": "in_review",
+      "occurrences": 13,
+      "updatedAt": "2026-08-11T13:07:00+08:00"
+    },
+    {
+      "id": "TT-AERO-PHEN-SEPARATION0001",
+      "canonicalNameZh": "流动分离",
+      "canonicalNameEn": "flow separation",
+      "category": "physical_phenomenon",
+      "symbol": null,
+      "aliases": [
+        "边界层分离",
+        "分离"
+      ],
+      "definition": "近壁流动在逆压梯度等作用下脱离固体表面的流动现象。",
+      "definitionScope": "必须记录发生区域与判据",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [
+        {
+          "type": "AFFECTS",
+          "target": "TT-AERO-METRIC-7F2A91C4",
+          "label": "增加气动损失"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-02-P08-FIG11-C"
+      ],
+      "confidence": 0.86,
+      "reviewStatus": "candidate",
+      "occurrences": 11,
+      "updatedAt": "2026-08-11T08:44:00+08:00"
+    },
+    {
+      "id": "TT-BC-INLET-TOTALP0001",
+      "canonicalNameZh": "进口总压",
+      "canonicalNameEn": "inlet total pressure",
+      "category": "boundary_condition",
+      "symbol": "p₀,in",
+      "aliases": [
+        "入口总压",
+        "进口滞止压力"
+      ],
+      "definition": "在计算域或试验段进口给定或测得的总压边界量。",
+      "definitionScope": "必须记录绝对值/相对值、参考压力及测量面",
+      "unit": "Pa",
+      "quantityKind": "pressure",
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-DEMO-01-P04-TBL02-R01C03"
+      ],
+      "confidence": 0.92,
+      "reviewStatus": "in_review",
+      "occurrences": 9,
+      "updatedAt": "2026-08-11T15:07:00+08:00"
+    },
+    {
+      "id": "TT-CONSTRAINT-SMOOTH0001",
+      "canonicalNameZh": "几何光顺约束",
+      "canonicalNameEn": "geometry smoothness constraint",
+      "category": "constraint_action",
+      "symbol": null,
+      "aliases": [
+        "光顺性约束",
+        "曲率连续约束"
+      ],
+      "definition": "限制几何曲率、曲率变化率或控制点变化以保证叶型表面光顺的设计约束。",
+      "definitionScope": "参数化叶型优化；约束表达式必须由案例记录",
+      "unit": null,
+      "quantityKind": null,
+      "relations": [],
+      "evidenceRefs": [
+        "EVD-DEMO-01-P06-EQ03"
+      ],
+      "confidence": 0.83,
+      "reviewStatus": "candidate",
+      "occurrences": 5,
+      "updatedAt": "2026-08-11T12:12:00+08:00"
+    }
+  ],
+  "cases": [
+    {
+      "id": "BC-TURB-62D7C0C71B",
+      "autoKey": "paper:63a6a4c56573557c257d5d99b940bc1004965316fbc0950725be9e3c3140a583:case:primary",
+      "name": "InTech-Inverse heat conduction problems · 自动抽取案例",
+      "caseType": "experiment",
+      "caseRole": "reference",
+      "completeness": "C1",
+      "documentRefs": [
+        "DOC-PAPER-E20B506D8C"
+      ],
+      "designObject": {
+        "id": "OBJ-AUTO-B75F90369F",
+        "component": "受热试件",
+        "stage": "reference"
+      },
+      "targets": [
+        {
+          "termId": "TT-PHYSICAL-QUANTITY-18ED85455F",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-METHOD-MODEL-70EB54EC78",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-PHYSICAL-QUANTITY-74B3C23FBB",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        }
+      ],
+      "geometry": {
+        "id": "GEO-AUTO-32F06DF391",
+        "representation": "unresolved",
+        "parameters": []
+      },
+      "condition": {
+        "id": "COND-AUTO-FC46F15DEC",
+        "values": []
+      },
+      "constraints": [],
+      "runs": [
+        {
+          "id": "RUN-AUTO-11B4D8C6F7",
+          "type": "literature_method",
+          "model": "逆热传导",
+          "mesh": null
+        }
+      ],
+      "results": [],
+      "evidenceRefs": [
+        "EVD-AUTO-75B563907A"
+      ],
+      "reviewStatus": "candidate",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "sourceConfidence": 0.72,
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "BC-TURB-199B3844C9",
+      "autoKey": "paper:458603060cbc9a0160edc528e6825f02324907c66600e1131ad4045d8c7df0a4:case:primary",
+      "name": "Estimation of Surface Heat Flux and Surface Temperature du… · 自动抽取案例",
+      "caseType": "experiment",
+      "caseRole": "reference",
+      "completeness": "C1",
+      "documentRefs": [
+        "DOC-PAPER-406106091B"
+      ],
+      "designObject": {
+        "id": "OBJ-AUTO-C66854763F",
+        "component": "受热试件",
+        "stage": "reference"
+      },
+      "targets": [
+        {
+          "termId": "TT-PHYSICAL-QUANTITY-18ED85455F",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-PHYSICAL-QUANTITY-9FBE12238B",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-METHOD-MODEL-70EB54EC78",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-PHYSICAL-QUANTITY-74B3C23FBB",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        }
+      ],
+      "geometry": {
+        "id": "GEO-AUTO-C71FFE92A5",
+        "representation": "unresolved",
+        "parameters": []
+      },
+      "condition": {
+        "id": "COND-AUTO-C0CB954772",
+        "values": []
+      },
+      "constraints": [],
+      "runs": [
+        {
+          "id": "RUN-AUTO-E82281E0A3",
+          "type": "literature_method",
+          "model": "逆热传导",
+          "mesh": null
+        }
+      ],
+      "results": [],
+      "evidenceRefs": [
+        "EVD-AUTO-A3C8E1160F"
+      ],
+      "reviewStatus": "candidate",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "sourceConfidence": 0.72,
+      "updatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "BC-TURB-FBFF297AC0",
+      "autoKey": "paper:5f19fd139ffd58a64720141ba335d1359c2aaabf7aa628b8d18e991f2fe62f70:case:primary",
+      "name": "Establishment of a long-short-term-memory model to predict… · 自动抽取案例",
+      "caseType": "hybrid",
+      "caseRole": "reference",
+      "completeness": "C1",
+      "documentRefs": [
+        "DOC-PAPER-1B00DFB58F"
+      ],
+      "designObject": {
+        "id": "OBJ-AUTO-C8CD9E95AF",
+        "component": "气膜冷却系统",
+        "stage": "reference"
+      },
+      "targets": [
+        {
+          "termId": "TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-METHOD-MODEL-EC363086AC",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-PERFORMANCE-METRIC-7019669EEB",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-METHOD-MODEL-603C2079AE",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        }
+      ],
+      "geometry": {
+        "id": "GEO-AUTO-F1E2C041BA",
+        "representation": "unresolved",
+        "parameters": []
+      },
+      "condition": {
+        "id": "COND-AUTO-A2C1F8E439",
+        "values": []
+      },
+      "constraints": [],
+      "runs": [
+        {
+          "id": "RUN-AUTO-633F75A107",
+          "type": "literature_method",
+          "model": "机器学习、长短期记忆网络、深度学习",
+          "mesh": null
+        }
+      ],
+      "results": [],
+      "evidenceRefs": [
+        "EVD-AUTO-51F2A69105"
+      ],
+      "reviewStatus": "candidate",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "sourceConfidence": 0.72,
+      "updatedAt": "2026-08-18T03:19:58.235Z"
+    },
+    {
+      "id": "BC-TURB-74805DE8CE",
+      "autoKey": "paper:02ea64c25f590f670eb10b79f17a7eca9d36a9f2adeac1a39b8558058d26f6fb:case:primary",
+      "name": "Establishment of a generalizable model on a small-scale da… · 自动抽取案例",
+      "caseType": "hybrid",
+      "caseRole": "reference",
+      "completeness": "C1",
+      "documentRefs": [
+        "DOC-PAPER-FF7D8FDAC7"
+      ],
+      "designObject": {
+        "id": "OBJ-AUTO-AE51C085F7",
+        "component": "涡轮叶片",
+        "stage": "reference"
+      },
+      "targets": [
+        {
+          "termId": "TT-METHOD-MODEL-659E02FDDE",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-COMPONENT-02FEE5D93B",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-METHOD-MODEL-EC363086AC",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        }
+      ],
+      "geometry": {
+        "id": "GEO-AUTO-0CD59447DB",
+        "representation": "unresolved",
+        "parameters": []
+      },
+      "condition": {
+        "id": "COND-AUTO-7565A39F1D",
+        "values": []
+      },
+      "constraints": [],
+      "runs": [
+        {
+          "id": "RUN-AUTO-B7042B15CD",
+          "type": "literature_method",
+          "model": "深度学习、机器学习",
+          "mesh": null
+        }
+      ],
+      "results": [],
+      "evidenceRefs": [
+        "EVD-AUTO-EEB08FEDF4"
+      ],
+      "reviewStatus": "candidate",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "sourceConfidence": 0.72,
+      "updatedAt": "2026-08-18T03:19:58.235Z"
+    },
+    {
+      "id": "BC-TURB-D4A0A337F3",
+      "autoKey": "paper:892f39e92c4abd3421e0614e184ee20c6575c727c6f130b52648d76106575387:case:primary",
+      "name": "An inverse boundary element methodgenetic · 自动抽取案例",
+      "caseType": "simulation",
+      "caseRole": "optimized",
+      "completeness": "C1",
+      "documentRefs": [
+        "DOC-PAPER-7A2449F821"
+      ],
+      "designObject": {
+        "id": "OBJ-AUTO-D8F6C84DE0",
+        "component": "气膜冷却系统",
+        "stage": "optimized"
+      },
+      "targets": [
+        {
+          "termId": "TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-PHYSICAL-QUANTITY-18ED85455F",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-PHYSICAL-QUANTITY-74B3C23FBB",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-METHOD-MODEL-2E8701DC45",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        }
+      ],
+      "geometry": {
+        "id": "GEO-AUTO-696DE160DD",
+        "representation": "unresolved",
+        "parameters": []
+      },
+      "condition": {
+        "id": "COND-AUTO-B0F69EFADF",
+        "values": []
+      },
+      "constraints": [],
+      "runs": [
+        {
+          "id": "RUN-AUTO-3AE7AE9874",
+          "type": "literature_method",
+          "model": "边界元法",
+          "mesh": null
+        }
+      ],
+      "results": [],
+      "evidenceRefs": [
+        "EVD-AUTO-E8E8192282"
+      ],
+      "reviewStatus": "candidate",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "sourceConfidence": 0.72,
+      "updatedAt": "2026-08-18T03:19:58.234Z"
+    },
+    {
+      "id": "BC-TURB-E8488723FC",
+      "autoKey": "paper:1312e585fe70c57bac2dfa489c76c3b2f7f07e46d6ec55cd24c255804b0fd424:case:primary",
+      "name": "A machine learning approach to quantify the film cooling s… · 自动抽取案例",
+      "caseType": "hybrid",
+      "caseRole": "reference",
+      "completeness": "C1",
+      "documentRefs": [
+        "DOC-PAPER-93B085D5BA"
+      ],
+      "designObject": {
+        "id": "OBJ-AUTO-A08DEB7BAF",
+        "component": "涡轮叶片",
+        "stage": "reference"
+      },
+      "targets": [
+        {
+          "termId": "TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-METHOD-MODEL-EC363086AC",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-COMPONENT-02FEE5D93B",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-PERFORMANCE-METRIC-7019669EEB",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        }
+      ],
+      "geometry": {
+        "id": "GEO-AUTO-6DBEC13A51",
+        "representation": "unresolved",
+        "parameters": []
+      },
+      "condition": {
+        "id": "COND-AUTO-3341D8ECA9",
+        "values": []
+      },
+      "constraints": [],
+      "runs": [
+        {
+          "id": "RUN-AUTO-FBD269191D",
+          "type": "literature_method",
+          "model": "机器学习",
+          "mesh": null
+        }
+      ],
+      "results": [],
+      "evidenceRefs": [
+        "EVD-AUTO-3AA68EF55F"
+      ],
+      "reviewStatus": "candidate",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z",
+      "sourceConfidence": 0.72,
+      "updatedAt": "2026-08-18T03:19:58.234Z"
+    },
+    {
+      "id": "BC-TURB-E99B5DC742",
+      "autoKey": "paper:1329db533566995c4b5eec4a221393ab5c84a7c83e3b08f203c3551c1a61df42:case:primary",
+      "name": "Recent advances in film cooling enhancement: A review · 自动抽取案例",
+      "caseType": "reported_design",
+      "caseRole": "reference",
+      "completeness": "C1",
+      "documentRefs": [
+        "DOC-PAPER-853CBACE3D"
+      ],
+      "designObject": {
+        "id": "OBJ-AUTO-15D45EE3DD",
+        "component": "气膜冷却系统",
+        "stage": "reference"
+      },
+      "targets": [
+        {
+          "termId": "TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        },
+        {
+          "termId": "TT-PERFORMANCE-METRIC-7019669EEB",
+          "sourceValue": "论文正文命中",
+          "role": "reported_concept",
+          "reviewStatus": "candidate"
+        }
+      ],
+      "geometry": {
+        "id": "GEO-AUTO-C96B65961D",
+        "representation": "unresolved",
+        "parameters": []
+      },
+      "condition": {
+        "id": "COND-AUTO-385B646B4D",
+        "values": []
+      },
+      "constraints": [],
+      "runs": [],
+      "results": [],
+      "evidenceRefs": [
+        "EVD-AUTO-D20FEC04F1"
+      ],
+      "reviewStatus": "candidate",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z",
+      "sourceConfidence": 0.72,
+      "updatedAt": "2026-08-18T03:19:58.234Z"
+    },
+    {
+      "id": "BC-TURB-4D8A20C7F1",
+      "name": "DemoPaper01 · 优化叶型 · 设计点",
+      "caseType": "simulation",
+      "caseRole": "optimized",
+      "completeness": "C2",
+      "documentRefs": [
+        "DOC-DEMO-01"
+      ],
+      "designObject": {
+        "id": "OBJ-DEMO-01-OPT",
+        "component": "涡轮静叶",
+        "stage": "optimized"
+      },
+      "targets": [
+        {
+          "termId": "TT-AERO-METRIC-7F2A91C4",
+          "sourceValue": "minimize loss",
+          "role": "design_target",
+          "reviewStatus": "approved"
+        }
+      ],
+      "geometry": {
+        "id": "GEO-DEMO-01-OPT",
+        "representation": "parameterized_section",
+        "parameters": [
+          {
+            "termId": "TT-GEO-PARAM-CHORD0001",
+            "value": 76.4,
+            "unit": "mm"
+          },
+          {
+            "label": "安装角",
+            "value": 47.2,
+            "unit": "deg"
+          }
+        ]
+      },
+      "condition": {
+        "id": "COND-DEMO-01-DP",
+        "values": [
+          {
+            "termId": "TT-AERO-QTY-MACH0001",
+            "label": "出口等熵马赫数",
+            "value": 0.75,
+            "unit": "1"
+          },
+          {
+            "termId": "TT-AERO-COND-INC0001",
+            "label": "攻角",
+            "value": 0,
+            "unit": "deg"
+          }
+        ]
+      },
+      "constraints": [
+        "几何光顺",
+        "出口流量保持"
+      ],
+      "runs": [
+        {
+          "id": "RUN-DEMO-01-RANS-SST",
+          "type": "RANS",
+          "model": "SST k–ω",
+          "mesh": "2.3M cells"
+        }
+      ],
+      "results": [
+        {
+          "id": "RES-DEMO-01-LOSS",
+          "metric": "总压损失系数",
+          "value": 0.031,
+          "unit": "1",
+          "comparison": "较基准降低 8.2%"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-01-P04-CAP01",
+        "EVD-DEMO-01-P05-FIG06-S02"
+      ],
+      "reviewStatus": "in_review",
+      "updatedAt": "2026-08-11T14:40:00+08:00"
+    },
+    {
+      "id": "BC-TURB-7A11F30C9E",
+      "name": "DemoPaper01 · 基准叶型 · 设计点",
+      "caseType": "simulation",
+      "caseRole": "baseline",
+      "completeness": "C3",
+      "documentRefs": [
+        "DOC-DEMO-01"
+      ],
+      "designObject": {
+        "id": "OBJ-DEMO-01-BASE",
+        "component": "涡轮静叶",
+        "stage": "baseline"
+      },
+      "targets": [],
+      "geometry": {
+        "id": "GEO-DEMO-01-BASE",
+        "representation": "parameterized_section",
+        "parameters": [
+          {
+            "termId": "TT-GEO-PARAM-CHORD0001",
+            "value": 76.4,
+            "unit": "mm"
+          }
+        ]
+      },
+      "condition": {
+        "id": "COND-DEMO-01-DP",
+        "values": [
+          {
+            "termId": "TT-AERO-QTY-MACH0001",
+            "label": "出口等熵马赫数",
+            "value": 0.75,
+            "unit": "1"
+          }
+        ]
+      },
+      "constraints": [],
+      "runs": [
+        {
+          "id": "RUN-DEMO-01-BASE",
+          "type": "RANS",
+          "model": "SST k–ω",
+          "mesh": "2.3M cells"
+        }
+      ],
+      "results": [
+        {
+          "id": "RES-DEMO-01-BASELOSS",
+          "metric": "总压损失系数",
+          "value": 0.0338,
+          "unit": "1",
+          "comparison": "基准值"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-01-P05-FIG06-S01"
+      ],
+      "reviewStatus": "approved",
+      "updatedAt": "2026-08-10T18:12:00+08:00"
+    },
+    {
+      "id": "BC-TURB-2F88A90D31",
+      "name": "DemoPaper03 · 试验叶栅 · i=+5°",
+      "caseType": "experiment",
+      "caseRole": "variant",
+      "completeness": "C2",
+      "documentRefs": [
+        "DOC-DEMO-03"
+      ],
+      "designObject": {
+        "id": "OBJ-DEMO-03-CASCADE",
+        "component": "线性涡轮叶栅",
+        "stage": "reference"
+      },
+      "targets": [],
+      "geometry": {
+        "id": "GEO-DEMO-03-CASCADE",
+        "representation": "table_parameters",
+        "parameters": [
+          {
+            "termId": "TT-GEO-PARAM-CHORD0001",
+            "value": 82,
+            "unit": "mm"
+          }
+        ]
+      },
+      "condition": {
+        "id": "COND-DEMO-03-I5",
+        "values": [
+          {
+            "termId": "TT-AERO-COND-INC0001",
+            "label": "攻角",
+            "value": 5,
+            "unit": "deg"
+          },
+          {
+            "termId": "TT-AERO-QTY-MACH0001",
+            "label": "出口马赫数",
+            "value": 0.62,
+            "unit": "1"
+          }
+        ]
+      },
+      "constraints": [],
+      "runs": [
+        {
+          "id": "RUN-DEMO-03-EXP-I5",
+          "type": "experiment",
+          "model": "linear cascade rig",
+          "mesh": null
+        }
+      ],
+      "results": [
+        {
+          "id": "RES-DEMO-03-I5-LOSS",
+          "metric": "总压损失系数",
+          "value": 0.041,
+          "unit": "1",
+          "comparison": "较 i=0° 增加 17%"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-03-P07-T01"
+      ],
+      "reviewStatus": "needs_resolution",
+      "updatedAt": "2026-08-11T11:22:00+08:00"
+    },
+    {
+      "id": "BC-TURB-4CC2D3A810",
+      "name": "DemoPaper04 · SST模型 · 跨声速工况",
+      "caseType": "simulation",
+      "caseRole": "variant",
+      "completeness": "C1",
+      "documentRefs": [
+        "DOC-DEMO-04"
+      ],
+      "designObject": {
+        "id": "OBJ-DEMO-04-TURB",
+        "component": "涡轮动叶",
+        "stage": "reference"
+      },
+      "targets": [],
+      "geometry": {
+        "id": "GEO-DEMO-04",
+        "representation": "image_trace",
+        "parameters": []
+      },
+      "condition": {
+        "id": "COND-DEMO-04-TRANS",
+        "values": [
+          {
+            "termId": "TT-AERO-QTY-MACH0001",
+            "label": "出口等熵马赫数",
+            "value": 1.12,
+            "unit": "1"
+          }
+        ]
+      },
+      "constraints": [],
+      "runs": [
+        {
+          "id": "RUN-DEMO-04-SST",
+          "type": "RANS",
+          "model": "SST k–ω",
+          "mesh": "not reported"
+        }
+      ],
+      "results": [
+        {
+          "id": "RES-DEMO-04-LOSS",
+          "metric": "总压损失系数",
+          "value": null,
+          "unit": "1",
+          "comparison": "由图数字化，待复核"
+        }
+      ],
+      "evidenceRefs": [
+        "EVD-DEMO-04-P09-FIG08-SST"
+      ],
+      "reviewStatus": "needs_resolution",
+      "updatedAt": "2026-08-11T15:53:00+08:00"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EVD-AUTO-75B563907A",
+      "autoKey": "paper:63a6a4c56573557c257d5d99b940bc1004965316fbc0950725be9e3c3140a583:case:BC-TURB-62D7C0C71B:object",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-E20B506D8C",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Inverse Heat Conduction Problems",
+      "contextBefore": "1",
+      "contextAfter": "Krzysztof Grysa Kielce University of Technology Poland 1. Introduction In the heat conduction problems if the heat flux and/or temperature histories at the surface of a solid b",
+      "targetType": "blade_case",
+      "targetId": "BC-TURB-62D7C0C71B",
+      "fieldPath": "/designObject/component",
+      "supportRole": "mention",
+      "confidence": 0.72,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:63a6a4c56573557c",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-6CBC4261EF",
+      "autoKey": "paper:63a6a4c56573557c257d5d99b940bc1004965316fbc0950725be9e3c3140a583:term:TT-PHYSICAL-QUANTITY-74B3C23FBB",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-E20B506D8C",
+      "page": 3,
+      "locator": "第 3 页 · 正文词项",
+      "quote": "the outward normal; hc denotes the heat transfer coefficient, [W/m2 K]; Tb , qb and T0 are",
+      "contextBefore": "[K]; k denotes thermal conductivity, [W/m K]; Q v is the rate of heat generation per unit volume, [W/m3], frequently termed as source function;  / n means differentiation along",
+      "contextAfter": " of the domain  is divided into three disjoint parts denoted with subscripts D for given functions and Te stands for environmental temperature, tf – final time. The boundary",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-QUANTITY-74B3C23FBB",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:63a6a4c56573557c",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-A42E1E3464",
+      "autoKey": "paper:63a6a4c56573557c257d5d99b940bc1004965316fbc0950725be9e3c3140a583:term:TT-METHOD-MODEL-70EB54EC78",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-E20B506D8C",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Inverse Heat Conduction Problems",
+      "contextBefore": "1",
+      "contextAfter": "Krzysztof Grysa Kielce University of Technology Poland 1. Introduction In the heat conduction problems if the heat flux and/or temperature histories at the surface of a solid b",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-70EB54EC78",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:63a6a4c56573557c",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-285DB9EF87",
+      "autoKey": "paper:63a6a4c56573557c257d5d99b940bc1004965316fbc0950725be9e3c3140a583:term:TT-PHYSICAL-QUANTITY-18ED85455F",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-E20B506D8C",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "In the heat conduction problems if the heat flux and/or temperature histories at the surface",
+      "contextBefore": "1 Inverse Heat Conduction Problems Krzysztof Grysa Kielce University of Technology Poland 1. Introduction",
+      "contextAfter": "of a solid body are known as functions of time, then the temperature distribution can be found. This is termed as a direct problem. However in many heat transfer situations, the su",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-QUANTITY-18ED85455F",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:63a6a4c56573557c",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-A3C8E1160F",
+      "autoKey": "paper:458603060cbc9a0160edc528e6825f02324907c66600e1131ad4045d8c7df0a4:case:BC-TURB-199B3844C9:object",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-406106091B",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "during Inverse Heat Conduction under Varying Spray",
+      "contextBefore": "e Scientific World Journal Volume 2014, Article ID 721620, 13 pages http://dx.doi.org/10.1155/2014/721620 Research Article Estimation of Surface Heat Flux and Surface Temperature",
+      "contextAfter": "Parameters and Sample Initial Temperature Muhammad Aamir,1 Qiang Liao,1 Xun Zhu,1 Aqeel-ur-Rehman,2 Hong Wang,1 and Muhammad Zubair3 1 Key Laboratory of Low-grade Energy Utili",
+      "targetType": "blade_case",
+      "targetId": "BC-TURB-199B3844C9",
+      "fieldPath": "/designObject/component",
+      "supportRole": "mention",
+      "confidence": 0.72,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:458603060cbc9a01",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-9800E2DF7D",
+      "autoKey": "paper:458603060cbc9a0160edc528e6825f02324907c66600e1131ad4045d8c7df0a4:term:TT-PHYSICAL-QUANTITY-74B3C23FBB",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-406106091B",
+      "page": 2,
+      "locator": "第 2 页 · 正文词项",
+      "quote": "is supposed to be achieved if the multiplication product of boundary heat transfer coefficient ℎ at 𝑥 = 𝐿 are unknown",
+      "contextBefore": "s study deals with a boundary inverse problem. In a boundary is called ultrafast cooling [17, 18]. Ultrafast cooling (UFC) inverse problem, boundary heat flux at 𝑥 = 0 and/or the",
+      "contextAfter": "plate thickness (mm) and cooling rate (∘ C/s) is greater than a and objective is to determine heat flux boundary condition threshold value of 800 [19, 20]. as function of time, whi",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-QUANTITY-74B3C23FBB",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:458603060cbc9a01",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-5EB0DB6389",
+      "autoKey": "paper:458603060cbc9a0160edc528e6825f02324907c66600e1131ad4045d8c7df0a4:term:TT-METHOD-MODEL-70EB54EC78",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-406106091B",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "during Inverse Heat Conduction under Varying Spray",
+      "contextBefore": "e Scientific World Journal Volume 2014, Article ID 721620, 13 pages http://dx.doi.org/10.1155/2014/721620 Research Article Estimation of Surface Heat Flux and Surface Temperature",
+      "contextAfter": "Parameters and Sample Initial Temperature Muhammad Aamir,1 Qiang Liao,1 Xun Zhu,1 Aqeel-ur-Rehman,2 Hong Wang,1 and Muhammad Zubair3 1 Key Laboratory of Low-grade Energy Utili",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-70EB54EC78",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:458603060cbc9a01",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-C5AA6E8606",
+      "autoKey": "paper:458603060cbc9a0160edc528e6825f02324907c66600e1131ad4045d8c7df0a4:term:TT-PHYSICAL-QUANTITY-9FBE12238B",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-406106091B",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Estimation of Surface Heat Flux and Surface Temperature",
+      "contextBefore": "Hindawi Publishing Corporation e Scientific World Journal Volume 2014, Article ID 721620, 13 pages http://dx.doi.org/10.1155/2014/721620 Research Article",
+      "contextAfter": "during Inverse Heat Conduction under Varying Spray Parameters and Sample Initial Temperature Muhammad Aamir,1 Qiang Liao,1 Xun Zhu,1 Aqeel-ur-Rehman,2 Hong Wang,1 and Muhammad Z",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-QUANTITY-9FBE12238B",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:458603060cbc9a01",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-C4A827F996",
+      "autoKey": "paper:458603060cbc9a0160edc528e6825f02324907c66600e1131ad4045d8c7df0a4:term:TT-PHYSICAL-QUANTITY-18ED85455F",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-406106091B",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Estimation of Surface Heat Flux and Surface Temperature",
+      "contextBefore": "Hindawi Publishing Corporation e Scientific World Journal Volume 2014, Article ID 721620, 13 pages http://dx.doi.org/10.1155/2014/721620 Research Article",
+      "contextAfter": "during Inverse Heat Conduction under Varying Spray Parameters and Sample Initial Temperature Muhammad Aamir,1 Qiang Liao,1 Xun Zhu,1 Aqeel-ur-Rehman,2 Hong Wang,1 and Muhammad Z",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-QUANTITY-18ED85455F",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:458603060cbc9a01",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-51F2A69105",
+      "autoKey": "paper:5f19fd139ffd58a64720141ba335d1359c2aaabf7aa628b8d18e991f2fe62f70:case:BC-TURB-FBFF297AC0:object",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-1B00DFB58F",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Article history: Film cooling is an important and widely used technology to protect hot sections of gas turbines.",
+      "contextBefore": "ng, Shanghai Jiao Tong University, Shanghai, 200240, China c China Aerodynamics Research and Development Center, Mianyang, Sichuan, 621000 a r t i c l e i n f o a b s t r a c t",
+      "contextAfter": "The last Received 20 March 2020 decades witnessed a fast growth of research and publications in the field of film cooling. However, except Revised 6 July 2020 for the correlation",
+      "targetType": "blade_case",
+      "targetId": "BC-TURB-FBFF297AC0",
+      "fieldPath": "/designObject/component",
+      "supportRole": "mention",
+      "confidence": 0.72,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:5f19fd139ffd58a6",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-8A78E6B239",
+      "autoKey": "paper:5f19fd139ffd58a64720141ba335d1359c2aaabf7aa628b8d18e991f2fe62f70:term:TT-METHOD-MODEL-659E02FDDE",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-1B00DFB58F",
+      "page": 3,
+      "locator": "第 3 页 · 正文词项",
+      "quote": "versarial Networks (GAN) [15] based on multiple convolution lay- The present study utilized an advanced deep learning algoers, to further improve the accuracy of the models.",
+      "contextBefore": "ained in the network. Ad- parameters could be succeeded and transferred to a higher-fidelity ditionally, the authors proposed a more advanced Generative Ad- dataset in the future.",
+      "contextAfter": "These novel rithm to model the superposition of film cooling under compliconcepts made CNN very eﬃcient in reducing the required sample cated conditions, including multiple blowin",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-659E02FDDE",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:5f19fd139ffd58a6",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-936DC6D135",
+      "autoKey": "paper:5f19fd139ffd58a64720141ba335d1359c2aaabf7aa628b8d18e991f2fe62f70:term:TT-METHOD-MODEL-603C2079AE",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-1B00DFB58F",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Establishment of a long-short-term-memory model to predict film",
+      "contextBefore": "t and Mass Transfer 160 (2020) 120231 Contents lists available at ScienceDirect International Journal of Heat and Mass Transfer journal homepage: www.elsevier.com/locate/hmt",
+      "contextAfter": "cooling effectiveness under superposition conditions Li Yang a,b, Qi Wang a,b, Kang Huang a,c,∗, Yu Rao b a State Key Laboratory of Aerodynamics, Mianyang, Sichuan, 621000, China",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-603C2079AE",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:5f19fd139ffd58a6",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-2207ED0669",
+      "autoKey": "paper:5f19fd139ffd58a64720141ba335d1359c2aaabf7aa628b8d18e991f2fe62f70:term:TT-PERFORMANCE-METRIC-7019669EEB",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-1B00DFB58F",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": ") and film cooling effectiveness, recent studies attempted to use highmainstream condition parameters (turbulence intensity, stream- fidelity simulations and measurement methods to characterize film",
+      "contextBefore": "treamwise hole pitch, scattered hole distributions etc.), Due to the diﬃculty to establish a robust model to predict coolant condition parameters (blowing ratio, density ratio etc.",
+      "contextAfter": "wise pressure gradient, flow bending, surface curvature etc.). All cooling, focusing on full coverage and transient effects. Andreini the parameters mentioned above have non-neglig",
+      "targetType": "term_token",
+      "targetId": "TT-PERFORMANCE-METRIC-7019669EEB",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:5f19fd139ffd58a6",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-1A8A89E356",
+      "autoKey": "paper:5f19fd139ffd58a64720141ba335d1359c2aaabf7aa628b8d18e991f2fe62f70:term:TT-METHOD-MODEL-EC363086AC",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-1B00DFB58F",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "also be transferred from simulation datasets to experimental datasets using advanced machine learning",
+      "contextBefore": "rows of holes. The presented method could serve as a base model that allowed past and future film cooling research to contribute to a common data base. Meanwhile, the model could",
+      "contextAfter": "algorithms in the future. © 2020 Elsevier Ltd. All rights reserved. 1. Introduction non-linear and complicated, which made it extremely diﬃcult to model film cooling. As a cons",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-EC363086AC",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:5f19fd139ffd58a6",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-875A4E1DE8",
+      "autoKey": "paper:5f19fd139ffd58a64720141ba335d1359c2aaabf7aa628b8d18e991f2fe62f70:term:TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-1B00DFB58F",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Article history: Film cooling is an important and widely used technology to protect hot sections of gas turbines.",
+      "contextBefore": "ng, Shanghai Jiao Tong University, Shanghai, 200240, China c China Aerodynamics Research and Development Center, Mianyang, Sichuan, 621000 a r t i c l e i n f o a b s t r a c t",
+      "contextAfter": "The last Received 20 March 2020 decades witnessed a fast growth of research and publications in the field of film cooling. However, except Revised 6 July 2020 for the correlation",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:5f19fd139ffd58a6",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-EEB08FEDF4",
+      "autoKey": "paper:02ea64c25f590f670eb10b79f17a7eca9d36a9f2adeac1a39b8558058d26f6fb:case:BC-TURB-74805DE8CE:object",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-FF7D8FDAC7",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "predict the surface pressure distribution of gas turbine blades",
+      "contextBefore": ") 118878 Contents lists available at ScienceDirect Energy journal homepage: www.elsevier.com/locate/energy Establishment of a generalizable model on a small-scale dataset to",
+      "contextAfter": "Qi Wang, Li Yang*, Yu Rao School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China a r t i c l e i n f o a b s t r a c t Article history: The main",
+      "targetType": "blade_case",
+      "targetId": "BC-TURB-74805DE8CE",
+      "fieldPath": "/designObject/component",
+      "supportRole": "mention",
+      "confidence": 0.72,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:02ea64c25f590f67",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-0B58E27595",
+      "autoKey": "paper:02ea64c25f590f670eb10b79f17a7eca9d36a9f2adeac1a39b8558058d26f6fb:term:TT-METHOD-MODEL-EC363086AC",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-FF7D8FDAC7",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "where there are requirements of quickly evaluating the perfor- Advanced modeling methods, such as machine learning and",
+      "contextBefore": "-consuming and computationally expensive to are required for high-precision turbomachinery design and perform CFD simulations in aerodynamic design and optimization, optimization.",
+      "contextAfter": "mance of multiple designs based on detailed flow fields and making deep learning, can overcome the disadvantage mentioned above to adjustments accordingly. Therefore, there is a ne",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-EC363086AC",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:02ea64c25f590f67",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-B5FA1219BC",
+      "autoKey": "paper:02ea64c25f590f670eb10b79f17a7eca9d36a9f2adeac1a39b8558058d26f6fb:term:TT-COMPONENT-02FEE5D93B",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-FF7D8FDAC7",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "predict the surface pressure distribution of gas turbine blades",
+      "contextBefore": ") 118878 Contents lists available at ScienceDirect Energy journal homepage: www.elsevier.com/locate/energy Establishment of a generalizable model on a small-scale dataset to",
+      "contextAfter": "Qi Wang, Li Yang*, Yu Rao School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China a r t i c l e i n f o a b s t r a c t Article history: The main",
+      "targetType": "term_token",
+      "targetId": "TT-COMPONENT-02FEE5D93B",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:02ea64c25f590f67",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-579ED11B57",
+      "autoKey": "paper:02ea64c25f590f670eb10b79f17a7eca9d36a9f2adeac1a39b8558058d26f6fb:term:TT-METHOD-MODEL-659E02FDDE",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-FF7D8FDAC7",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "mance of multiple designs based on detailed flow fields and making deep learning, can overcome the disadvantage mentioned above to",
+      "contextBefore": "ations in aerodynamic design and optimization, optimization. where there are requirements of quickly evaluating the perfor- Advanced modeling methods, such as machine learning and",
+      "contextAfter": "adjustments accordingly. Therefore, there is a need for developing a a certain extent because of its strong data characterization ability cost-effective and accurate method, which",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-659E02FDDE",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:02ea64c25f590f67",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-4C4F6183F6",
+      "autoKey": "paper:a51b247ddf9b75bf6f0ff22a115c5c4c2291b421502e86a2d020a61151bc08fc:term:TT-METHOD-MODEL-EC363086AC",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-62BCD27093",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "As part of the burgeoning field of scientific machine learning [1], physics-informed neural networks",
+      "contextBefore": "of training epochs. An Appendix contains additional results with Burger’s and Helmholtz PDEs, which confirmed the trends observed in the Allen-Cahn experiments. 1 Introduction",
+      "contextAfter": "(PINNs) have emerged recently as an alternative to traditional partial different equation (PDE) solvers [2, 3, 4, 5]. Typical black-box deep learning methodologies do not take in",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-EC363086AC",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:a51b247ddf9b75bf",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-E00946BB76",
+      "autoKey": "paper:a51b247ddf9b75bf6f0ff22a115c5c4c2291b421502e86a2d020a61151bc08fc:term:TT-METHOD-MODEL-659E02FDDE",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-62BCD27093",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "application of deep neural networks to the numerical solution of nonlinear partial",
+      "contextBefore": "009.04544v2 [cs.LG] 15 Sep 2020 College Station, TX USA {levimcclenny,ulisses}@tamu.edu Abstract Physics-Informed Neural Networks (PINNs) have emerged recently as a promising",
+      "contextAfter": "differential equations (PDEs). However, the original PINN algorithm is known to suffer from stability and accuracy problems in cases where the solution has sharp spatio-temporal",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-659E02FDDE",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:a51b247ddf9b75bf",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-6D2049B953",
+      "autoKey": "paper:a51b247ddf9b75bf6f0ff22a115c5c4c2291b421502e86a2d020a61151bc08fc:term:TT-METHOD-MODEL-ABD89F18DE",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-62BCD27093",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "differential equations (PDEs).",
+      "contextBefore": "u.edu Abstract Physics-Informed Neural Networks (PINNs) have emerged recently as a promising application of deep neural networks to the numerical solution of nonlinear partial",
+      "contextAfter": "However, the original PINN algorithm is known to suffer from stability and accuracy problems in cases where the solution has sharp spatio-temporal transitions. These “stiff” PDE",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-ABD89F18DE",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:a51b247ddf9b75bf",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-84D42C3152",
+      "autoKey": "paper:a51b247ddf9b75bf6f0ff22a115c5c4c2291b421502e86a2d020a61151bc08fc:term:TT-METHOD-MODEL-C19A60CBDE",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-62BCD27093",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Self-Adaptive Physics-Informed Neural Networks",
+      "contextBefore": "",
+      "contextAfter": "using a Soft Attention Mechanism Levi D. McClenny∗ Ulisses Braga-Neto Department of Electrical and Computer Engineering Texas A&M University arXiv:2009.04544v2 [cs.LG] 15 Sep",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-C19A60CBDE",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:a51b247ddf9b75bf",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-E8E8192282",
+      "autoKey": "paper:892f39e92c4abd3421e0614e184ee20c6575c727c6f130b52648d76106575387:case:BC-TURB-D4A0A337F3:object",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-7A2449F821",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "within film cooling holes/slots, Inverse Problems in Science and Engineering, 13:1, 79-98, DOI:",
+      "contextBefore": "icle: M. Silieti , E. Divo & A. J. Kassab (2005) An inverse boundary element method/ genetic algorithm based approach for retrieval of multi-dimensional heat transfer coefficients",
+      "contextAfter": "10.1080/10682760412331284363 To link to this article: https://doi.org/10.1080/10682760412331284363 Published online: 22 Aug 2006. Submit your article to this journal Article",
+      "targetType": "blade_case",
+      "targetId": "BC-TURB-D4A0A337F3",
+      "fieldPath": "/designObject/component",
+      "supportRole": "mention",
+      "confidence": 0.72,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:892f39e92c4abd34",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-2936153FB7",
+      "autoKey": "paper:892f39e92c4abd3421e0614e184ee20c6575c727c6f130b52648d76106575387:term:TT-PERFORMANCE-METRIC-7019669EEB",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-7A2449F821",
+      "page": 2,
+      "locator": "第 2 页 · 正文词项",
+      "quote": "To define film cooling effectiveness ð\u0001Þ, the",
+      "contextBefore": "ete locations along a surface exposed to a high temperature environment to protect that surface not only in the immediate region of injection but also in the downstream region [1].",
+      "contextAfter": "surface temperature downstream of the cooling slot is to be measured or computed. *Corresponding author. Email: kassab@mail.ucf.edu Inverse Problems in Science and Engineering",
+      "targetType": "term_token",
+      "targetId": "TT-PERFORMANCE-METRIC-7019669EEB",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:892f39e92c4abd34",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-92DD69C2BA",
+      "autoKey": "paper:892f39e92c4abd3421e0614e184ee20c6575c727c6f130b52648d76106575387:term:TT-PHYSICAL-QUANTITY-9FBE12238B",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-7A2449F821",
+      "page": 2,
+      "locator": "第 2 页 · 正文词项",
+      "quote": "surface temperature downstream of the cooling slot is to be measured or computed.",
+      "contextBefore": "temperature environment to protect that surface not only in the immediate region of injection but also in the downstream region [1]. To define film cooling effectiveness ð\u0001Þ, the",
+      "contextAfter": "*Corresponding author. Email: kassab@mail.ucf.edu Inverse Problems in Science and Engineering ISSN 1741-5977 print: ISSN 1741-5985 online ß 2005 Taylor & Francis Ltd http://w",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-QUANTITY-9FBE12238B",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:892f39e92c4abd34",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-3F3144B8B4",
+      "autoKey": "paper:892f39e92c4abd3421e0614e184ee20c6575c727c6f130b52648d76106575387:term:TT-METHOD-MODEL-2E8701DC45",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-7A2449F821",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "An inverse boundary element method/genetic",
+      "contextBefore": "Inverse Problems in Science and Engineering ISSN: 1741-5977 (Print) 1741-5985 (Online) Journal homepage: https://www.tandfonline.com/loi/gipe20",
+      "contextAfter": "algorithm based approach for retrieval of multidimensional heat transfer coefficients within film cooling holes/slots M. Silieti , E. Divo & A. J. Kassab To cite this article: M.",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-2E8701DC45",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:892f39e92c4abd34",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-0598DF63F0",
+      "autoKey": "paper:892f39e92c4abd3421e0614e184ee20c6575c727c6f130b52648d76106575387:term:TT-PHYSICAL-QUANTITY-74B3C23FBB",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-7A2449F821",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "algorithm based approach for retrieval of multidimensional heat transfer coefficients within film",
+      "contextBefore": "oblems in Science and Engineering ISSN: 1741-5977 (Print) 1741-5985 (Online) Journal homepage: https://www.tandfonline.com/loi/gipe20 An inverse boundary element method/genetic",
+      "contextAfter": "cooling holes/slots M. Silieti , E. Divo & A. J. Kassab To cite this article: M. Silieti , E. Divo & A. J. Kassab (2005) An inverse boundary element method/ genetic algorithm bas",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-QUANTITY-74B3C23FBB",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:892f39e92c4abd34",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-72D9A3DE36",
+      "autoKey": "paper:892f39e92c4abd3421e0614e184ee20c6575c727c6f130b52648d76106575387:term:TT-PHYSICAL-QUANTITY-18ED85455F",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-7A2449F821",
+      "page": 2,
+      "locator": "第 2 页 · 正文词项",
+      "quote": "amenable to measurement, while the temperature and surface heat flux distributions are",
+      "contextBefore": "e methodology is developed as a means of determining heat transfer coefficient distributions in film cooling holes/slots. Thermal conditions are over-specified at exposed surfaces",
+      "contextAfter": "unknown at the film cooling hole/slot walls. The latter are determined in an iterative manner by solving an inverse problem whose objective is to adjust the film-cooling hole/slo",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-QUANTITY-18ED85455F",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:892f39e92c4abd34",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-DD27A66D00",
+      "autoKey": "paper:892f39e92c4abd3421e0614e184ee20c6575c727c6f130b52648d76106575387:term:TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-7A2449F821",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "within film cooling holes/slots, Inverse Problems in Science and Engineering, 13:1, 79-98, DOI:",
+      "contextBefore": "icle: M. Silieti , E. Divo & A. J. Kassab (2005) An inverse boundary element method/ genetic algorithm based approach for retrieval of multi-dimensional heat transfer coefficients",
+      "contextAfter": "10.1080/10682760412331284363 To link to this article: https://doi.org/10.1080/10682760412331284363 Published online: 22 Aug 2006. Submit your article to this journal Article",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:892f39e92c4abd34",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-3AA68EF55F",
+      "autoKey": "paper:1312e585fe70c57bac2dfa489c76c3b2f7f07e46d6ec55cd24c255804b0fd424:case:BC-TURB-E8488723FC:object",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-93B085D5BA",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "A machine learning approach to quantify the film cooling superposition",
+      "contextBefore": "Thermal Sciences 162 (2021) 106774 Contents lists available at ScienceDirect International Journal of Thermal Sciences journal homepage: http://www.elsevier.com/locate/ijts",
+      "contextAfter": "effect for effusion cooling structures Li Yang a, Wei Dai a, Yu Rao a, *, Minking K. Chyu b a School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, 200240, Ch",
+      "targetType": "blade_case",
+      "targetId": "BC-TURB-E8488723FC",
+      "fieldPath": "/designObject/component",
+      "supportRole": "mention",
+      "confidence": 0.72,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:1312e585fe70c57b",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.369Z"
+    },
+    {
+      "id": "EVD-AUTO-5F88572DA2",
+      "autoKey": "paper:1312e585fe70c57bac2dfa489c76c3b2f7f07e46d6ec55cd24c255804b0fd424:term:TT-PHYSICAL-QUANTITY-9FBE12238B",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-93B085D5BA",
+      "page": 2,
+      "locator": "第 2 页 · 正文词项",
+      "quote": "Ts external surface temperature of the effusion plate, [K] ε logic value representing hole distribution, [− ]",
+      "contextBefore": "d by simulations and used as Tc coolant inlet temperature, [K] the reference to calculate relative errors, [− ] Tg mainstream inlet temperature, [K] ξ convolution variable, [− ]",
+      "contextAfter": "t thickness of the effusion plate, [mm] ρc density of coolant air, [kg/m3] si streamwise sample size, [mm] ρg density of hot gas, [kg/m3] sj spanwise sample size, [mm] σ relativ",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-QUANTITY-9FBE12238B",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:1312e585fe70c57b",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-AUTO-78E6F5784D",
+      "autoKey": "paper:1312e585fe70c57bac2dfa489c76c3b2f7f07e46d6ec55cd24c255804b0fd424:term:TT-PERFORMANCE-METRIC-7019669EEB",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-93B085D5BA",
+      "page": 2,
+      "locator": "第 2 页 · 正文词项",
+      "quote": "coefficients and the adiabatic film cooling effectiveness generally non-linear mappings between data was applied in different aspects of",
+      "contextBefore": "ears to aid the design and research. vious literature. A key finding of this effort was that the heat transfer The intelligent approximation ability of machine learning to regress",
+      "contextAfter": "increased with streamwise development and increased with increasing film cooling. One important use was to edit the turbulence model based blowing ratio. Most recently, metallic ad",
+      "targetType": "term_token",
+      "targetId": "TT-PERFORMANCE-METRIC-7019669EEB",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:1312e585fe70c57b",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-AUTO-67A42F8F5F",
+      "autoKey": "paper:1312e585fe70c57bac2dfa489c76c3b2f7f07e46d6ec55cd24c255804b0fd424:term:TT-COMPONENT-02FEE5D93B",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-93B085D5BA",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "including combustors liners, turbine blades and turbine endwall.",
+      "contextBefore": "g tool to regress the adiabatic cooling effectiveness effusion cooling. Additional capability of this method could be exploited in other film cooling sections in turbine engines,",
+      "contextAfter": "effusion cooling. Eckert et al. [5] compared convection cooling, tran­ 1. Introduction spiration cooling and film cooling using air as the coolant, and concluded that transpira",
+      "targetType": "term_token",
+      "targetId": "TT-COMPONENT-02FEE5D93B",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:1312e585fe70c57b",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-AUTO-6B1A92FC39",
+      "autoKey": "paper:1312e585fe70c57bac2dfa489c76c3b2f7f07e46d6ec55cd24c255804b0fd424:term:TT-METHOD-MODEL-EC363086AC",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-93B085D5BA",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "A machine learning approach to quantify the film cooling superposition",
+      "contextBefore": "Thermal Sciences 162 (2021) 106774 Contents lists available at ScienceDirect International Journal of Thermal Sciences journal homepage: http://www.elsevier.com/locate/ijts",
+      "contextAfter": "effect for effusion cooling structures Li Yang a, Wei Dai a, Yu Rao a, *, Minking K. Chyu b a School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, 200240, Ch",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-EC363086AC",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:1312e585fe70c57b",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-AUTO-01A89367C3",
+      "autoKey": "paper:1312e585fe70c57bac2dfa489c76c3b2f7f07e46d6ec55cd24c255804b0fd424:term:TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-93B085D5BA",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "A machine learning approach to quantify the film cooling superposition",
+      "contextBefore": "Thermal Sciences 162 (2021) 106774 Contents lists available at ScienceDirect International Journal of Thermal Sciences journal homepage: http://www.elsevier.com/locate/ijts",
+      "contextAfter": "effect for effusion cooling structures Li Yang a, Wei Dai a, Yu Rao a, *, Minking K. Chyu b a School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, 200240, Ch",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:1312e585fe70c57b",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-AUTO-14017FA95D",
+      "autoKey": "paper:764d4ed468c2b676c81fd56e24dd628db71c0dd4cd1df1768a8aac81dbbcf8d4:term:TT-METHOD-MODEL-EC363086AC",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-FBF1036E9D",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Galerkin method, but with several key changes using ideas from machine learning.",
+      "contextBefore": "ble when the dimension d becomes even moderately large. We propose to solve high-dimensional PDEs using a meshfree deep learning algorithm. The method is similar in spirit to the",
+      "contextAfter": "The Galerkin method is a widely-used computational method which seeks a reduced-form solution to a PDE as a linear combination of basis functions. The deep learning algorithm, o",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-EC363086AC",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:764d4ed468c2b676",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-AUTO-6B5D465EDC",
+      "autoKey": "paper:764d4ed468c2b676c81fd56e24dd628db71c0dd4cd1df1768a8aac81dbbcf8d4:term:TT-METHOD-MODEL-659E02FDDE",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-FBF1036E9D",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "DGM: A deep learning algorithm for solving partial differential",
+      "contextBefore": "",
+      "contextAfter": "equations Justin Sirignano∗ and Konstantinos Spiliopoulos†‡§ September 7, 2018 Abstract arXiv:1708.07469v5 [q-fin.MF] 5 Sep 2018 High-dimensional PDEs have been a longstandi",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-659E02FDDE",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:764d4ed468c2b676",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-AUTO-342C20E91D",
+      "autoKey": "paper:764d4ed468c2b676c81fd56e24dd628db71c0dd4cd1df1768a8aac81dbbcf8d4:term:TT-METHOD-MODEL-ABD89F18DE",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-FBF1036E9D",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "High-dimensional PDEs have been a longstanding computational challenge.",
+      "contextBefore": "g algorithm for solving partial differential equations Justin Sirignano∗ and Konstantinos Spiliopoulos†‡§ September 7, 2018 Abstract arXiv:1708.07469v5 [q-fin.MF] 5 Sep 2018",
+      "contextAfter": "We propose to solve highdimensional PDEs by approximating the solution with a deep neural network which is trained to satisfy the differential operator, initial condition, and bo",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-ABD89F18DE",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:764d4ed468c2b676",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-AUTO-D20FEC04F1",
+      "autoKey": "paper:1329db533566995c4b5eec4a221393ab5c84a7c83e3b08f203c3551c1a61df42:case:BC-TURB-E99B5DC742:object",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-853CBACE3D",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Recent advances in film cooling enhancement:",
+      "contextBefore": ", 33(4): 1119–1136 Chinese Society of Aeronautics and Astronautics & Beihang University Chinese Journal of Aeronautics cja@buaa.edu.cn www.sciencedirect.com REVIEW ARTICLE",
+      "contextAfter": "A review Jingzhou ZHANG *, Shengchang ZHANG, Chunhua WANG, Xiaoming TAN Jiangsu Province Key Laboratory of Aerospace Power System, College of Energy and Power Engineering, Nanjing",
+      "targetType": "blade_case",
+      "targetId": "BC-TURB-E99B5DC742",
+      "fieldPath": "/designObject/component",
+      "supportRole": "mention",
+      "confidence": 0.72,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:1329db533566995c",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-AUTO-A072A87C51",
+      "autoKey": "paper:1329db533566995c4b5eec4a221393ab5c84a7c83e3b08f203c3551c1a61df42:term:TT-PERFORMANCE-METRIC-7019669EEB",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-853CBACE3D",
+      "page": 3,
+      "locator": "第 3 页 · 正文词项",
+      "quote": "Shaped film cooling holes batic film cooling effectiveness of fan-shaped hole, even on a",
+      "contextBefore": "om- 3. Passive strategies for film cooling enhancement plicated multi-parameter influence presents an extreme complicity in the accurate correlations for predicting the adia- 3.1.",
+      "contextAfter": "simply flat surface, making it still attractive to the researchers recently.39–41 Of particular is the multi-parameter optimization One of the most inspiring achievements in the",
+      "targetType": "term_token",
+      "targetId": "TT-PERFORMANCE-METRIC-7019669EEB",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:1329db533566995c",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-AUTO-52B346CC03",
+      "autoKey": "paper:1329db533566995c4b5eec4a221393ab5c84a7c83e3b08f203c3551c1a61df42:term:TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-853CBACE3D",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Recent advances in film cooling enhancement:",
+      "contextBefore": ", 33(4): 1119–1136 Chinese Society of Aeronautics and Astronautics & Beihang University Chinese Journal of Aeronautics cja@buaa.edu.cn www.sciencedirect.com REVIEW ARTICLE",
+      "contextAfter": "A review Jingzhou ZHANG *, Shengchang ZHANG, Chunhua WANG, Xiaoming TAN Jiangsu Province Key Laboratory of Aerospace Power System, College of Energy and Power Engineering, Nanjing",
+      "targetType": "term_token",
+      "targetId": "TT-PHYSICAL-PHENOMENON-BEB0E9C544",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:1329db533566995c",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-AUTO-F3810F4F89",
+      "autoKey": "paper:e5ca01a530c293df7ddb823abb9910054855a041da727ce960561566063b6eff:term:TT-METHOD-MODEL-659E02FDDE",
+      "type": "text_span",
+      "documentId": "DOC-PAPER-865B11304B",
+      "page": 1,
+      "locator": "第 1 页 · 正文词项",
+      "quote": "Knowledge distillation (KD) transfers knowledge from one deep learning model (the teacher) to",
+      "contextBefore": "r. Our method sets a new state-of-the-art in many transfer tasks, and sometimes even outperforms the teacher network when combined with knowledge distillation. 1 I NTRODUCTION",
+      "contextAfter": "another (the student). The objective originally proposed by Hinton et al. (2015) minimizes the KL divergence between the teacher and student outputs. This formulation makes intui",
+      "targetType": "term_token",
+      "targetId": "TT-METHOD-MODEL-659E02FDDE",
+      "fieldPath": "/canonicalNameEn",
+      "supportRole": "mention",
+      "confidence": 0.82,
+      "reviewStatus": "candidate",
+      "assignee": "待分配",
+      "sourceVersion": "sha256:e5ca01a530c293df",
+      "generatedBy": "paper-rule-v1",
+      "generatedAt": "2026-08-18T03:17:06.368Z"
+    },
+    {
+      "id": "EVD-DEMO-01-P05-FIG06-S02",
+      "type": "curve_series",
+      "documentId": "DOC-DEMO-01",
+      "page": 5,
+      "locator": "Fig. 6 · panel b · series Optimized",
+      "quote": "The optimized blade reduces the mixed-out total pressure loss coefficient by 8.2% at the design condition.",
+      "contextBefore": "Aerodynamic performance at the design point is compared in Fig. 6.",
+      "contextAfter": "The improvement is mainly attributed to weaker suction-side diffusion.",
+      "targetType": "blade_case",
+      "targetId": "BC-TURB-4D8A20C7F1",
+      "fieldPath": "/results/0/value",
+      "supportRole": "value",
+      "confidence": 0.88,
+      "reviewStatus": "in_review",
+      "assignee": "李工",
+      "sourceVersion": "sha256:5ba256…"
+    },
+    {
+      "id": "EVD-DEMO-03-P07-T01",
+      "type": "table_cell",
+      "documentId": "DOC-DEMO-03",
+      "page": 7,
+      "locator": "Table 3 · row i=+5° · column ω",
+      "quote": "Incidence +5 deg: total pressure loss coefficient = 0.041.",
+      "contextBefore": "Table 3 summarizes the pitch-averaged outlet measurements.",
+      "contextAfter": "Positive incidence increases the loss core near the suction surface.",
+      "targetType": "blade_case",
+      "targetId": "BC-TURB-2F88A90D31",
+      "fieldPath": "/results/0/value",
+      "supportRole": "value",
+      "confidence": 0.96,
+      "reviewStatus": "needs_resolution",
+      "assignee": "王老师",
+      "sourceVersion": "sha256:0c41bd…"
+    },
+    {
+      "id": "EVD-DEMO-04-P09-FIG08-SST",
+      "type": "curve_series",
+      "documentId": "DOC-DEMO-04",
+      "page": 9,
+      "locator": "Fig. 8 · SST series · digitized point Ma=1.12",
+      "quote": "Figure 8 compares the loss coefficient predicted by four turbulence models.",
+      "contextBefore": "All computations share the same inlet boundary conditions.",
+      "contextAfter": "The curve legend is partially obscured in the available scan.",
+      "targetType": "blade_case",
+      "targetId": "BC-TURB-4CC2D3A810",
+      "fieldPath": "/results/0/value",
+      "supportRole": "value",
+      "confidence": 0.61,
+      "reviewStatus": "needs_resolution",
+      "assignee": "赵工",
+      "sourceVersion": "sha256:72eb1f…"
+    },
+    {
+      "id": "EVD-DEMO-03-P04-EQ01",
+      "type": "equation",
+      "documentId": "DOC-DEMO-03",
+      "page": 4,
+      "locator": "Equation 1 · incidence definition",
+      "quote": "The incidence angle i is defined positive when the inlet flow angle increases relative to the design metal angle.",
+      "contextBefore": "The blade metal angle at inlet is used as the reference.",
+      "contextAfter": "Five incidence settings from −10° to +10° were tested.",
+      "targetType": "term_token",
+      "targetId": "TT-AERO-COND-INC0001",
+      "fieldPath": "/definition",
+      "supportRole": "definition",
+      "confidence": 0.91,
+      "reviewStatus": "in_review",
+      "assignee": "李工",
+      "sourceVersion": "sha256:0c41bd…"
+    },
+    {
+      "id": "EVD-DEMO-01-P06-EQ03",
+      "type": "equation",
+      "documentId": "DOC-DEMO-01",
+      "page": 6,
+      "locator": "Equation 3 · curvature constraint",
+      "quote": "The second derivative of the blade profile is constrained to prevent non-smooth geometry updates.",
+      "contextBefore": "A 20-variable Hicks–Henne parameterization is used.",
+      "contextAfter": "Thickness and trailing-edge radius constraints are also imposed.",
+      "targetType": "term_token",
+      "targetId": "TT-CONSTRAINT-SMOOTH0001",
+      "fieldPath": "/definition",
+      "supportRole": "definition",
+      "confidence": 0.83,
+      "reviewStatus": "candidate",
+      "assignee": "周工",
+      "sourceVersion": "sha256:5ba256…"
+    }
+  ],
+  "reviewEvents": [
+    {
+      "id": "REV-BC-DEMO-01-0042",
+      "targetType": "evidence",
+      "targetId": "EVD-DEMO-01-P05-FIG06-S02",
+      "fieldPath": "/results/0/value",
+      "action": "edit",
+      "before": "0.031",
+      "after": "0.033",
+      "reasonCode": "wrong_curve_series",
+      "comment": "原值误取 Baseline 曲线；已按图例绑定 Optimized 系列并重新数字化。",
+      "reviewer": "李工",
+      "role": "reviewer",
+      "timestamp": "2026-08-11T14:30:00+08:00"
+    },
+    {
+      "id": "REV-TT-DEMO-03-0018",
+      "targetType": "term_token",
+      "targetId": "TT-AERO-COND-INC0001",
+      "fieldPath": "/definitionScope",
+      "action": "raise_conflict",
+      "before": null,
+      "after": "正负号约定依来源定义",
+      "reasonCode": "wrong_definition",
+      "comment": "Demo Paper 03 的正攻角方向与 Paper 07 相反，不能合并为无范围定义。",
+      "reviewer": "王老师",
+      "role": "domain_expert",
+      "timestamp": "2026-08-11T13:18:00+08:00"
+    },
+    {
+      "id": "REV-BC-DEMO-01-0036",
+      "targetType": "blade_case",
+      "targetId": "BC-TURB-7A11F30C9E",
+      "fieldPath": null,
+      "action": "accept",
+      "before": "in_review",
+      "after": "approved",
+      "reasonCode": "verified",
+      "comment": "几何、工况、Run 与结果归属均已回看正文和图注。",
+      "reviewer": "赵工",
+      "role": "reviewer",
+      "timestamp": "2026-08-10T18:12:00+08:00"
+    }
+  ]
+}

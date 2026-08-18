@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="以术语词元和结构化设计案例为核心的涡轮叶片工程知识工作台。" />
+    <meta name="theme-color" content="#f3f7ff" />
+    <title>涡轮叶片词元库 · 工程知识工作台</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="route-dashboard">
+    <a class="skip-link" href="#workspace">跳到主要内容</a>
+
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="topbar-brand">
+          <button class="mobile-menu" type="button" aria-label="打开导航" id="mobile-menu">☰</button>
+          <button class="brand" type="button" data-route="dashboard" aria-label="返回工程知识工作台">
+            <span class="brand-mark" aria-hidden="true"><i></i><b></b><em></em></span>
+            <span><strong>涡轮叶片词元库</strong><small>工程知识工作台</small></span>
+          </button>
+        </div>
+
+        <nav class="sidebar" aria-label="主导航">
+          <div class="nav-list">
+            <button class="nav-item is-active" type="button" data-route="dashboard"><span>工作台</span></button>
+            <button class="nav-item" type="button" data-route="documents"><span>论文资料</span><em id="nav-doc-count">10</em></button>
+            <button class="nav-item" type="button" data-route="terms"><span>术语词元</span></button>
+            <button class="nav-item" type="button" data-route="cases"><span>设计案例</span></button>
+            <button class="nav-item" type="button" data-route="review"><span>证据审核</span><em id="nav-review-count">5</em></button>
+            <button class="nav-item" type="button" data-route="guide"><span>项目说明</span></button>
+            <button class="nav-item" type="button" data-route="schema"><span>数据规范</span></button>
+          </div>
+          <section class="sidebar-demo" aria-label="数据底座进度">
+            <div class="sidebar-demo-head"><span>10 篇论文示例库</span><strong id="sidebar-progress">70%</strong></div>
+            <div class="progress-track"><i id="sidebar-progress-bar" style="width:70%"></i></div>
+            <p>先完成可追溯的数据闭环，再进入设计辅助模型。</p>
+          </section>
+        </nav>
+
+        <div class="topbar-actions">
+          <label class="global-search" title="搜索知识库">
+            <span aria-hidden="true">⌕</span>
+            <input id="global-search" type="search" placeholder="搜索词元、案例或证据" autocomplete="off" />
+            <kbd>⌘ K</kbd>
+          </label>
+          <button class="icon-button" id="refresh-button" type="button" title="刷新数据" aria-label="刷新数据">↻</button>
+          <button class="reviewer-chip" type="button" id="reviewer-chip" title="当前审核人">
+            <span>李</span><span><strong>李工</strong><small>当前审核人</small></span>
+          </button>
+        </div>
+      </header>
+
+      <div class="page-context" aria-live="polite">
+        <div><span class="eyebrow" id="page-eyebrow">工程知识工作区</span><h1 id="page-title">工程知识工作台</h1></div>
+        <div class="service-pill"><span class="status-dot"></span><span>数据服务正常</span><small>数据规范 v0.1.0</small></div>
+      </div>
+
+      <main id="workspace" tabindex="-1">
+        <div class="loading-screen" role="status">
+          <div class="loading-mark"><span></span><span></span><span></span></div>
+          <p>正在装载工程知识底座…</p>
+        </div>
+      </main>
+    </div>
+
+    <div class="modal-layer" id="modal-layer" hidden></div>
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
